@@ -3,643 +3,1283 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Legacy Performance Institute | The Standard Has a New Name</title>
-<meta name="description" content="World-class trainers. World-class facility. World-class standards. Bring your training business to Legacy, find your trainer, or apply for 24-hour VIP access in Del Mar and San Diego.">
-<meta property="og:title" content="Legacy Performance Institute | The Standard Has a New Name">
+<title>Legacy Performance Institute · The Standard Has a New Name</title>
+<meta name="description" content="World-class trainers. World-class facility. World-class standards. Bring your training business to Legacy, get matched with a trainer, grab a day pass or apply for 24-hour VIP access in Del Mar and San Diego.">
+<meta property="og:title" content="Legacy Performance Institute · The Standard Has a New Name">
 <meta property="og:description" content="World-class trainers. World-class facility. World-class standards. Del Mar and San Diego.">
-<meta property="og:image" content="https://legacyperformanceteam.com/assets/img/poster-legacy-sign.jpg">
+<meta property="og:image" content="https://legacyperformanceteam.com/assets/media/sign-1280.webp">
 <meta property="og:url" content="https://legacyperformanceteam.com/">
 <meta name="theme-color" content="#0D0D0E">
 <link rel="icon" type="image/svg+xml" href="/assets/img/lp-monogram.svg">
-<link rel="preload" href="/assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/michroma-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-400.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/michroma-400.woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/media/sign-1280.webp">
 <style>
-/* announcement + nav */
-.ann{display:block;background:var(--obsidian-3);border-bottom:1px solid var(--rule);text-align:center;padding:10px var(--pad);
-  font-family:var(--display);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--sand)}
-.ann b{color:var(--gold);font-weight:400}
-.ann:hover{color:var(--ivory)}
-nav{position:sticky;top:0;z-index:50;background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
-nav .logo img{height:44px;width:auto}
-nav .links{display:flex;gap:34px;font-family:var(--display);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--sand)}
-nav .links a:hover{color:var(--gold)}
-nav .btn{min-height:42px;padding:0 20px;font-size:9.5px}
-
-/* hero */
-.hero{position:relative;min-height:calc(100svh - 110px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(180deg,rgba(7,7,8,.55) 0%,rgba(7,7,8,.25) 35%,rgba(7,7,8,.82) 78%,var(--obsidian) 100%)}
-.hero .wrap{width:100%;padding-top:clamp(80px,14vh,160px);padding-bottom:clamp(40px,6vw,72px)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,9vw,132px);line-height:.92;letter-spacing:-.01em;margin:22px 0 22px;max-width:10.5em}
-.hero h1 em{font-style:italic;color:var(--sand)}
-.hero .sub{font-size:clamp(16px,1.4vw,19px);color:var(--sand);max-width:34em}
-.hero .sub strong{color:var(--ivory);font-weight:500}
-.play{display:inline-flex;align-items:center;gap:16px;margin-top:30px;background:none;border:0;color:var(--ivory);cursor:pointer;
-  font-family:var(--display);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase}
-.play i{width:56px;height:56px;border:1px solid var(--rule-gold);border-radius:50%;display:grid;place-items:center;transition:border-color .4s,background .4s}
-.play i::before{content:"";border-left:13px solid var(--ivory);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
-.play:hover i{border-color:var(--gold);background:rgba(200,162,74,.12)}
-
-/* path chooser */
-.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--rule-gold)}
-.path{display:block;padding:24px 26px 26px 0;border-right:1px solid var(--rule);transition:background .4s}
-.path + .path{padding-left:26px}
-.path:last-child{border-right:0}
-.path .n{font-family:var(--display);font-size:10px;letter-spacing:.24em;color:var(--gold)}
-.path h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.4vw,34px);line-height:1.05;margin:10px 0 6px}
-.path p{font-size:14.5px;color:var(--sand)}
-.path .go{display:inline-block;margin-top:14px;font-family:var(--display);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--ivory);border-bottom:1px solid var(--rule-gold);padding-bottom:3px;transition:color .3s,border-color .3s}
-.path:hover .go{color:var(--gold);border-color:var(--gold)}
-
-/* generic sections */
-section{position:relative}
-.sec{padding:clamp(80px,11vw,150px) 0}
-.sec.alt{background:var(--obsidian-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-h2.big{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:.98;letter-spacing:-.005em;margin:20px 0 24px;max-width:12em}
-h2.big em{font-style:italic;color:var(--sand)}
-.lede{font-size:clamp(16.5px,1.4vw,19px);color:var(--sand);max-width:36em}
-
-/* story */
-.story .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px)}
-.q blockquote{font-family:var(--serif);font-size:clamp(24px,2.3vw,32px);line-height:1.18;color:var(--ivory)}
-.q cite{display:block;margin-top:18px;font-style:normal;font-family:var(--display);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
-.q cite b{color:var(--gold);font-weight:400}
-.story .close{margin-top:clamp(56px,7vw,90px);padding-top:clamp(36px,4vw,48px);border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
-.story .close p{font-family:var(--serif);font-size:clamp(30px,3.6vw,52px);line-height:1.05}
-.story .close p em{color:var(--gold);font-style:italic}
-
-/* split layout */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:start}
-.split .media{position:sticky;top:110px}
-.split .media img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.split .media figcaption{margin-top:12px;font-family:var(--display);font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--stone)}
-.list{list-style:none;margin-top:36px;border-top:1px solid var(--rule)}
-.list li{display:grid;grid-template-columns:52px 1fr;padding:24px 0;border-bottom:1px solid var(--rule)}
-.list .n{font-family:var(--display);font-size:11px;letter-spacing:.2em;color:var(--gold);padding-top:6px}
-.list h4{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.1vw,30px);line-height:1.1;margin-bottom:6px}
-.list p{color:var(--sand);font-size:15.5px}
-.pull{margin-top:40px;padding-left:22px;border-left:1px solid var(--gold)}
-.pull blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2vw,28px);line-height:1.25}
-.pull cite{display:block;margin-top:12px;font-style:normal;font-family:var(--display);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
-
-/* form blocks */
-.formblock{margin-top:clamp(56px,7vw,90px);display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,80px);align-items:start;
-  padding-top:clamp(40px,5vw,60px);border-top:1px solid var(--rule-gold)}
-.formblock h3{font-family:var(--serif);font-weight:400;font-size:clamp(36px,3.8vw,54px);line-height:1;margin:16px 0 16px}
-.formblock p{color:var(--sand)}
-.formblock .note{margin-top:18px;font-size:13px;color:var(--stone)}
-.formwrap{background:var(--obsidian-3);border:1px solid var(--rule);min-height:520px;position:relative}
-.formwrap iframe{width:100%;border:0;min-height:640px;display:block}
-.formwrap .pending{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--stone);font-size:14px}
-.formwrap .pending b{display:block;font-family:var(--display);font-weight:400;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-
-/* clients */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(40px,5vw,60px);border-top:1px solid var(--rule)}
-.step{padding:28px 28px 30px 0;border-right:1px solid var(--rule)}
-.step + .step{padding-left:28px}
-.step:last-child{border-right:0}
-.step .n{font-family:var(--display);font-size:11px;color:var(--gold);letter-spacing:.2em}
-.step h4{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.3vw,32px);line-height:1.1;margin:14px 0 8px}
-.step p{color:var(--sand);font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.chips span{border:1px solid var(--rule);padding:9px 14px;font-family:var(--display);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--sand)}
-.clientgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,4vw,56px);margin-top:clamp(48px,6vw,72px);align-items:stretch}
-.clientgrid img{width:100%;height:100%;min-height:320px;object-fit:cover}
-.daypass{border:1px solid var(--rule-gold);padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:26px;
-  background:linear-gradient(160deg,rgba(75,58,46,.35),rgba(13,13,14,0) 70%)}
-.daypass .price{font-family:var(--serif);font-size:clamp(56px,6vw,84px);line-height:.9}
-.daypass .price small{font-family:var(--display);font-size:10px;letter-spacing:.26em;color:var(--stone);margin-left:10px;vertical-align:middle;text-transform:uppercase}
-.daypass h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1.05;margin:16px 0 10px}
-.daypass p{color:var(--sand)}
-.textlink{font-family:var(--display);font-size:10px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--rule-gold);padding-bottom:3px}
-.textlink:hover{color:var(--gold);border-color:var(--gold)}
-
-/* vip */
-.vip{position:relative;overflow:hidden;isolation:isolate}
-.vip .bg{position:absolute;inset:0;z-index:-1}
-.vip .bg img{width:100%;height:100%;object-fit:cover;opacity:.35}
-.vip .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--obsidian) 18%,rgba(13,13,14,.6) 60%,rgba(13,13,14,.85))}
-.vip .clock{font-family:var(--display);font-size:clamp(56px,10vw,150px);line-height:.9;color:transparent;-webkit-text-stroke:1px var(--rule-gold);letter-spacing:.02em;margin-top:10px}
-.vip .limited{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font-family:var(--display);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.vip .limited::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(200,162,74,.6);animation:pulse 2.2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(200,162,74,.55)}70%{box-shadow:0 0 0 12px rgba(200,162,74,0)}100%{box-shadow:0 0 0 0 rgba(200,162,74,0)}}
-
-/* transformation */
-.tgrid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:14px;margin-top:clamp(40px,5vw,64px)}
-.tgrid figure{position:relative;overflow:hidden}
-.tgrid figure img{width:100%;height:100%;object-fit:cover}
-.tgrid .a{grid-row:1 / span 2;min-height:460px}
-.tgrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(7,7,8,.88));
-  font-family:var(--display);font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--sand)}
-.newlist{display:flex;flex-wrap:wrap;gap:8px 30px;margin-top:30px;font-family:var(--serif);font-size:clamp(24px,2.4vw,34px);color:var(--ivory)}
-.newlist span:nth-child(even){color:var(--stone)}
-
-/* community band */
-.band{position:relative;min-height:70vh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,13,14,.2),rgba(13,13,14,.92))}
-.band .wrap{width:100%;padding-bottom:clamp(40px,6vw,80px)}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:1px solid var(--rule)}
-.fact{padding:24px 24px 0 0;border-right:1px solid var(--rule)}
-.fact + .fact{padding-left:24px}
-.fact:last-child{border-right:0}
-.fact .k{font-family:var(--serif);font-size:clamp(26px,2.6vw,38px);line-height:1.05}
-.fact .v{margin-top:8px;font-family:var(--display);font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
-
-/* apparel */
-.apparel{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(24px,4vw,56px);align-items:center}
-.apparel img{width:clamp(120px,14vw,190px);aspect-ratio:1;object-fit:cover;border:1px solid var(--rule)}
-.apparel h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.4vw,48px);line-height:1;margin:12px 0 10px}
-.apparel p{color:var(--sand)}
-.cd{display:inline-flex;gap:18px;margin-top:16px;font-family:var(--display);font-size:clamp(16px,1.6vw,20px);font-variant-numeric:tabular-nums}
-.cd span small{display:block;font-size:8px;letter-spacing:.26em;color:var(--stone);margin-top:4px}
-body.apparel-closed .apparel-sec,body.apparel-closed .ann.apparel{display:none}
-
-/* faq */
-.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px)}
-.faqgroup + .faqgroup{margin-top:36px}
-.faqgroup h4{font-family:var(--display);font-weight:400;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
-details{border-bottom:1px solid var(--rule)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--serif);font-size:clamp(21px,1.9vw,26px)}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--sans);font-size:22px;color:var(--gold);transition:transform .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 24px;color:var(--sand);max-width:40em}
-
-/* final */
-.final{text-align:center}
-.final .mark{width:84px;margin:0 auto 28px}
-.final h2{font-family:var(--serif);font-weight:400;font-size:clamp(50px,7vw,104px);line-height:.95}
-.final h2 em{font-style:italic;color:var(--sand)}
-.final .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px}
-
-footer.site{border-top:1px solid var(--rule);padding:56px 0 40px;font-size:14px;color:var(--sand)}
-footer.site .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
-footer.site img{height:48px;width:auto;margin-bottom:16px}
-footer.site h5{font-family:var(--display);font-weight:400;font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
-footer.site a:hover{color:var(--gold)}
-footer.site .legal{margin-top:44px;padding-top:22px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;font-size:12.5px;color:var(--stone)}
-
-/* film modal */
-.modal{position:fixed;inset:0;z-index:100;background:rgba(7,7,8,.94);display:none;align-items:center;justify-content:center;padding:4vw}
-.modal.open{display:flex}
-.modal video{width:min(1280px,100%);max-height:86vh;background:#000}
-.modal .x{position:absolute;top:18px;right:22px;background:none;border:1px solid var(--rule);color:var(--ivory);width:46px;height:46px;font-size:22px;cursor:pointer}
-.modal .x:hover{border-color:var(--gold);color:var(--gold)}
-
-/* mobile bar */
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-  background:rgba(13,13,14,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .45s}
-.mbar.show{transform:none}
-.mbar a{flex:1;min-height:46px;padding:0 8px;font-size:8.5px;letter-spacing:.18em}
-
-@media (max-width:960px){
-  nav .links{display:none}
-  .split,.formblock,.clientgrid,.faqgrid{grid-template-columns:1fr}
-  .split .media{position:static}
-  .split .media img{aspect-ratio:16/11}
-  .story .quotes{grid-template-columns:1fr}
-  .tgrid{grid-template-columns:1fr}
-  .tgrid .a{grid-row:auto;min-height:320px}
-  footer.site .cols{grid-template-columns:1fr}
-  .apparel{grid-template-columns:auto 1fr}
-  .apparel .btn{grid-column:1 / -1}
-}
-@media (max-width:720px){
-  .paths,.steps,.facts{grid-template-columns:1fr}
-  .path,.path + .path,.step,.step + .step,.fact,.fact + .fact{padding-left:0;padding-right:0;border-right:0;border-bottom:1px solid var(--rule)}
-  .fact{padding-bottom:20px}
-  .mbar{display:flex}
-  body{padding-bottom:74px}
-  nav .btn{display:none}
-  .apparel{grid-template-columns:1fr}
-  .apparel img{width:100%;aspect-ratio:16/10}
-  .band{min-height:auto;padding-top:46vh}
-  .band img{height:56vh;object-position:center top}
-  .band::after{background:linear-gradient(180deg,rgba(13,13,14,0) 0,rgba(13,13,14,.2) 30vh,var(--obsidian) 56vh)}
-  .ann .long{display:none}
-}
+@font-face{font-family:Michroma;src:url(/assets/fonts/michroma-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo-300.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Cormorant;src:url(/assets/fonts/cormorant-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cormorant;src:url(/assets/fonts/cormorant-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Cormorant;src:url(/assets/fonts/cormorant-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 </style>
 <script>
+/* Motion tier, decided before first paint: full | rm (reduced motion) | lite (save-data / low memory) */
+(function(d){var h=d.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches,c=navigator.connection||{},lite=c.saveData||(navigator.deviceMemory&&navigator.deviceMemory<=2);h.className=rm?'rm':lite?'lite':'full'})(document);
 /* ============ LAUNCH CONFIG ============
-   GHL form IDs (Legacy Performance sub-account). Each embed gets lead_source, interest and any
-   UTM params from the page URL appended, so hidden fields with those query keys are filled in.
+   GHL form IDs (Legacy Performance sub-account). Every embed gets lead_source, interest, landing_page and
+   any UTM params from the page URL appended, so hidden fields with those query keys are filled in.
    Leave an ID as '' to show the "form connecting" placeholder. */
-window.LPI = {
-  forms: {
-    trainer: '',                       // "Legacy Launch | Trainer Tour"
-    client:  '',                       // "Legacy Launch | Get Matched" (also used for day pass)
-    vip:     ''                        // "Legacy Launch | VIP Access"
-  },
-  leadSource: 'legacy-launch-page',
-  metaPixelId: '',                     // optional
-  ga4Id: '',                           // optional
-  apparelDeadline: '2026-12-18T17:00:00-08:00'
+window.LPI={
+  forms:{trainer:'',client:'',vip:''},   /* Legacy Launch | Trainer Tour · Get Matched (also day pass) · VIP Access */
+  leadSource:'legacy-launch-page',
+  metaPixelId:'', ga4Id:'',
+  apparelDeadline:'2026-12-18T17:00:00-08:00'
 };
 </script>
+<style>
+/* ART DIRECTION
+   The fitness-vertical framework (pinned hero frame, exhibition, one-roof assembly, two rooms, live journey,
+   pipeline, paths, inside, manifesto, close) rebuilt in the Legacy identity:
+   Obsidian / Charcoal / Ivory / Stone, Legacy Gold for detail. Cormorant for display, Michroma for labels and numerals, Archivo for text. */
+:root{color-scheme:dark;--black:#0D0D0E;--surface:#111113;--char:#16130F;--line:#1E1E20;--line2:#2B2B2D;--dim:#6A645C;--stone:#A69E92;--sand:#D8D0C3;--white:#F2EFE9;
+--copper:#C8A24A;--copper-l:#DCC07A;--copper-d:#8E7230;--ink:#0D0D0E;--paper:#F2EFE9;--rule:#DDD5C8;--green:#6FBF8E;--wood:#4B3A2E;
+--d:Cormorant,'Times New Roman',serif;--m:Michroma,'Helvetica Neue',Arial,sans-serif;--s:Archivo,'Helvetica Neue',Arial,sans-serif;--pad:clamp(20px,5.5vw,96px);--e:cubic-bezier(.2,.7,.2,1);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--black) var(--grain);color:var(--stone);font:300 17px/1.65 var(--s);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--d);font-weight:400;color:var(--white);letter-spacing:-.005em;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(50px,7vw,116px)}h3{font-size:clamp(26px,2.4vw,34px);line-height:1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--sand)}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lbl{font:400 10px/1.4 var(--m);letter-spacing:.3em;text-transform:uppercase;color:var(--copper);display:flex;align-items:center;gap:14px;margin:0 0 24px}
+.lbl:before{content:"";width:28px;height:1px;background:currentColor;flex:none}
+.lead{font-size:clamp(17px,1.4vw,20px);max-width:54ch;margin:26px 0 0}.lead b{color:var(--white);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:400 10px/1.2 var(--m);letter-spacing:.24em;text-transform:uppercase;text-decoration:none;text-align:center;color:var(--white);border:1px solid rgba(200,162,74,.55);background:transparent;cursor:pointer;transition:color .25s,border-color .25s,background .25s}
+.btn:hover{color:var(--copper-l);border-color:var(--copper-l)}.btn.solid{background:var(--white);color:var(--black);border-color:var(--white)}.btn.solid:hover{background:transparent;border-color:var(--copper);color:var(--white)}
+:focus-visible{outline:1px solid var(--copper-l);outline-offset:4px}
+.src{font-size:12px;letter-spacing:.03em;color:var(--dim)}
+.cap{font:400 8.5px/1 var(--m);letter-spacing:.28em;text-transform:uppercase;color:var(--white)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--e),transform 1s var(--e)}.rv.in{opacity:1;transform:none}
+.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}.ln>i{display:block;font-style:normal;transform:translateY(102%);transition:transform 1.1s var(--e)}
+.in .ln>i,.ln.in>i{transform:none}
+.rm .rv,.rm .ln>i{opacity:1;transform:none;transition:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:28px;padding:14px var(--pad);transition:background .4s,border-color .4s,transform .5s var(--e);border-bottom:1px solid transparent}
+.nav.solid{background:rgba(13,13,14,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+.nav.hide{transform:translateY(-100%)}
+.nav>a:first-child img{width:132px;height:auto}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0 auto;padding:0}
+.nav ul a{font:400 8.5px/1 var(--m);letter-spacing:.24em;text-transform:uppercase;color:var(--stone);text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.nav ul a.on,.nav ul a:hover{color:var(--white);border-color:var(--copper)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:9px}
+.prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--copper);z-index:60}
+@media(max-width:1100px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:420px){.nav>a:first-child img{width:110px}.nav .btn{padding:0 12px;font-size:8.5px}}
+</style>
 </head>
 <body>
-
-<a class="ann apparel" href="/apparel">The Founding Collection<span class="long"> · Limited edition</span> · Pre-orders close <b>Fri 12.18 · 5 PM</b> &nbsp;→</a>
-
-<nav>
-  <div class="wrap">
-    <a href="#top" class="logo" aria-label="Legacy Performance Institute"><img src="/assets/img/lp-lockup.svg" alt="Legacy Performance Institute"></a>
-    <div class="links">
-      <a href="#trainers">For Trainers</a>
-      <a href="#find-a-trainer">Find a Trainer</a>
-      <a href="#vip">VIP Access</a>
-    </div>
-    <button class="btn ghost" data-film>Watch the film</button>
-  </div>
+<div class="prog" id="prog"></div>
+<nav class="nav" id="nav" aria-label="Sections">
+  <a href="#top" aria-label="Legacy Performance Institute, back to top"><img src="/assets/img/lp-lockup.svg" alt="Legacy Performance Institute" width="132" height="40"></a>
+  <ul>
+    <li><a href="#why">Why</a></li><li><a href="#story">Story</a></li><li><a href="#work">Facility</a></li><li><a href="#every">Trainers</a></li><li><a href="#studio">Locations</a></li><li><a href="#demo">Journey</a></li><li><a href="#tiers">Paths</a></li><li><a href="#addons">Inside</a></li>
+  </ul>
+  <a class="btn" href="#start" data-path="trainer" data-track="nav_tour">Book a tour</a>
 </nav>
 
+<!-- ============ HERO: the film opens the page, then closes into a frame ============ -->
+<style>
+.hero{position:relative;height:165svh;background:var(--black)}
+.h-pin{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate}
+.h-media{position:absolute;inset:0;z-index:-2;clip-path:inset(var(--it,0px) var(--ir,0px) var(--ib,0px) var(--il,0px));will-change:clip-path}
+.h-media>img,.h-media>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 45%;transform:scale(var(--hz,1.1));transform-origin:55% 45%}
+.h-media>video{opacity:0;transition:opacity 1.4s}.h-media>video.on{opacity:1}
+.h-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,14,.92) 0%,rgba(13,13,14,.6) 42%,rgba(13,13,14,.12) 78%),linear-gradient(0deg,rgba(13,13,14,.96) 0%,rgba(13,13,14,0) 48%);opacity:var(--hd,1)}
+.h-grain{position:absolute;inset:0;z-index:-1;background:var(--grain);pointer-events:none}
+.h-frame{position:absolute;z-index:-1;border:1px solid rgba(200,162,74,.55);inset:var(--it,0px) var(--ir,0px) var(--ib,0px) var(--il,0px);opacity:var(--fo,0);pointer-events:none}
+.h-frame span{position:absolute;left:-1px;bottom:calc(100% + 10px);color:var(--copper-l)}
+.h-copy{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(96px,13vh,150px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:40px;align-items:end}
+.hero h1{font-size:clamp(64px,min(12.4vw,18svh),212px);line-height:.86;letter-spacing:-.015em}
+.hero h1 .ln{transform:translate3d(0,var(--y,0),0)}
+.hero h1 .ln:nth-child(3)>i{color:var(--copper-l);font-style:italic}
+.hero h1 .ln>i{transform:translateY(102%);animation:hup 1.2s var(--e) forwards}.hero h1 .ln:nth-child(2)>i{animation-delay:.1s}.hero h1 .ln:nth-child(3)>i{animation-delay:.2s}
+@keyframes hup{to{transform:none}}
+.h-side{opacity:var(--so,1);transform:translate3d(0,var(--sy,0),0)}
+.h-side .lead{margin:0;font-size:17px;max-width:none;color:rgba(242,239,233,.84);animation:fade 1.2s .6s both}
+.h-side .cta{display:flex;flex-direction:column;gap:10px;margin-top:26px;animation:fade 1.2s .8s both}.h-side .btn{width:100%}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}}
+.h-kick{position:absolute;left:var(--pad);top:clamp(90px,14vh,140px);animation:fade 1.2s .4s both;opacity:var(--so,1)}
+.ticker{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line2);overflow:hidden;white-space:nowrap;padding:16px 0;background:rgba(13,13,14,.62)}
+.ticker div{display:inline-flex;gap:40px;padding-right:40px;animation:tick 46s linear infinite;font:400 12px/1 var(--m);letter-spacing:.22em;text-transform:uppercase;color:var(--stone)}
+.ticker b{font-weight:400;color:var(--copper)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(max-width:820px){.h-copy{grid-template-columns:1fr;gap:26px;bottom:84px}.h-side .cta{flex-direction:row;flex-wrap:wrap}.h-side .btn{width:auto;flex:1 1 200px}.h-media:after{background:linear-gradient(0deg,rgba(13,13,14,.96) 8%,rgba(13,13,14,.5) 58%,rgba(13,13,14,.62) 100%)}}
+.rm .hero,.lite .hero{height:100svh}
+</style>
 <header class="hero" id="top">
-  <img class="poster" src="/assets/img/poster-legacy-sign.jpg" alt="">
-  <video autoplay muted loop playsinline preload="metadata" poster="/assets/img/poster-legacy-sign.jpg" aria-hidden="true">
-    <source src="/assets/video/hero-loop.mp4" type="video/mp4">
-  </video>
-  <div class="wrap">
-    <div class="label rv">Legacy Performance Institute · Del Mar &amp; San Diego</div>
-    <h1 class="rv">The standard has a new <em>name.</em></h1>
-    <p class="sub rv"><strong>World-class trainers. World-class facility. World-class standards.</strong> Built for the ones who want more.</p>
-    <button class="play rv" data-film><i></i>Watch the film</button>
-
-    <div class="paths rv" id="paths">
-      <a class="path" href="#trainers" data-track="path_trainer">
-        <div class="n">01 · Trainers</div>
-        <h3>Bring your business.</h3>
-        <p>Grow it under a world-class roof.</p>
-        <span class="go">Book a tour →</span>
-      </a>
-      <a class="path" href="#find-a-trainer" data-track="path_client">
-        <div class="n">02 · Clients</div>
-        <h3>Find your trainer.</h3>
-        <p>Get matched with the right coach.</p>
-        <span class="go">Get matched →</span>
-      </a>
-      <a class="path" href="#vip" data-track="path_vip">
-        <div class="n">03 · VIP</div>
-        <h3>24-hour access.</h3>
-        <p>Limited spots. Apply to claim yours.</p>
-        <span class="go">Apply now →</span>
-      </a>
+  <div class="h-pin" id="hPin">
+    <div class="h-media" id="hMedia">
+      <img src="/assets/media/sign-1280.webp" srcset="/assets/media/sign-800.webp 800w, /assets/media/sign-1280.webp 1280w" sizes="100vw" alt="" width="1280" height="720" fetchpriority="high" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 45%;transform:scale(var(--hz,1.1));transform-origin:55% 45%">
+      <video id="heroVid" muted loop playsinline preload="none" aria-hidden="true"></video>
     </div>
+    <div class="h-grain"></div>
+    <div class="h-frame" aria-hidden="true"><span class="cap">The reveal · 12.18</span></div>
+    <p class="lbl h-kick">Legacy Performance Institute · Del Mar · San Diego</p>
+    <div class="h-copy">
+      <h1 aria-label="The standard has a new name."><span class="ln" aria-hidden="true"><i>The standard</i></span><span class="ln" aria-hidden="true"><i>has a new</i></span><span class="ln" aria-hidden="true"><i>name.</i></span></h1>
+      <div class="h-side">
+        <p class="lead">World-class trainers. World-class facility. World-class standards. Two locations, Del Mar and San Diego. <b>Built for the ones who want more.</b></p>
+        <div class="cta"><button class="btn solid" type="button" data-film data-track="hero_film">▶ Watch the film</button><a class="btn" href="#tiers" data-track="hero_paths">Choose your path</a></div>
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
   </div>
 </header>
 
-<!-- STORY -->
-<section class="sec story">
-  <div class="wrap">
-    <div class="label rv">01 · The Story</div>
-    <h2 class="big rv">Built the hard way. <em>Rebuilt to a higher standard.</em></h2>
-    <div class="quotes">
-      <div class="q rv"><blockquote>“It was the first time that I realized that nobody was coming to save me.”</blockquote><cite><b>Scott</b> · Co-Owner</cite></div>
-      <div class="q rv"><blockquote>“Plan A has to work. So I put myself in the corner and I made it work.”</blockquote><cite><b>Tony</b> · General Manager</cite></div>
-      <div class="q rv"><blockquote>“World class means high standards. Our community is everything.”</blockquote><cite><b>Chris</b> · Co-Owner</cite></div>
+<!-- ============ 01 WHY ============ -->
+<style>
+.why{position:relative;padding:clamp(90px,11vw,170px) var(--pad) clamp(90px,10vw,150px)}
+.why-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(14px,1.8vw,28px)}
+.why-h{grid-column:1/11;grid-row:1;position:relative;z-index:2;font-size:clamp(56px,8.6vw,150px);line-height:.86;pointer-events:none}
+.why-fig{grid-column:6/13;grid-row:1/3;margin:clamp(100px,10.5vw,190px) 0 0;position:relative;aspect-ratio:4/5;max-height:92vh;overflow:hidden;clip-path:inset(var(--wc,18%) var(--wcx,24%) var(--wc,18%) var(--wcx,24%))}
+.why-fig img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(var(--ws,1.18))}
+.why-fig .cap{position:absolute;left:18px;bottom:18px}
+.why-l{grid-column:1/6;grid-row:2;padding-top:clamp(40px,5vw,80px)}
+.chain{list-style:none;margin:56px 0 0;padding:0;counter-reset:c}
+.chain li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:baseline;padding:8px 0;font:400 clamp(32px,3.2vw,50px)/1 var(--d);color:#2E2B27;transition:color .6s var(--e)}
+.chain li:before{counter-increment:c;content:"0" counter(c);font:400 9px/1 var(--m);letter-spacing:.2em;color:var(--dim)}
+.chain li span{position:relative;display:inline-block}
+.chain li span:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--copper);transform:scaleX(0);transform-origin:0 50%;transition:transform .8s var(--e)}
+.chain li.on{color:var(--white)}.chain li.on span:after{transform:none}
+.chain li:last-child.on{color:var(--copper-l);font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,3vw,48px);margin-top:clamp(90px,10vw,160px)}
+.stat{border-top:1px solid var(--line2);padding-top:22px}
+.stat:nth-child(2){margin-top:clamp(40px,6vw,110px)}.stat:nth-child(3){margin-top:clamp(80px,12vw,220px)}
+.stat b{display:block;font:400 clamp(100px,12vw,220px)/.8 var(--d);color:var(--white);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat b small{font-size:.42em;color:var(--copper-l);vertical-align:top;margin-left:4px}
+.stat p{margin:22px 0 12px;color:var(--white);font-weight:400;max-width:34ch}
+@media(max-width:900px){.why-h{grid-column:1/-1}.why-fig{grid-column:2/-1;grid-row:2;margin-top:-6vw}.why-l{grid-column:1/-1;grid-row:3}.stats{grid-template-columns:1fr}.stat:nth-child(n){margin-top:44px}}
+.rm .why-fig,.lite .why-fig{clip-path:none}.rm .why-fig img{transform:none}.rm .chain li,.lite .chain li{color:var(--white)}
+</style>
+<section class="why" id="why">
+  <div class="why-g">
+    <p class="lbl" style="grid-column:1/-1;grid-row:1;align-self:start;margin:0;transform:translateY(-54px)">01 · Why it matters</p>
+    <h2 class="why-h rv">Clients pick a coach before they walk in.</h2>
+    <figure class="why-fig" id="whyFig"><img src="/assets/media/trainer-800.webp" srcset="/assets/media/trainer-800.webp 800w, /assets/media/trainer-1280.webp 1280w" sizes="(max-width:900px) 90vw, 56vw" alt="A Legacy trainer on the gym floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:52% 40%"><span class="cap">On the floor · Legacy</span></figure>
+    <div class="why-l">
+      <p class="lead" style="margin:0">Before anyone books a session, they scroll your feed, look at where you train and read your reviews. <b>The room you train in is part of your brand.</b></p>
+      <ol class="chain" id="chain" aria-label="How the room becomes clients">
+        <li><span>First impressions</span></li><li><span>The room</span></li><li><span>The standard</span></li><li><span>Trust</span></li><li><span>Clients</span></li>
+      </ol>
     </div>
-    <div class="close rv">
-      <p>New facility. Same standards. <em>This is Legacy.</em></p>
-      <button class="btn ghost" data-film>Watch the film <span class="arr">→</span></button>
+  </div>
+  <div class="stats">
+    <div class="stat rv"><b data-count="63">0<small>%</small></b><p>of fitness and wellness operators say Instagram is their top channel for new clients.</p><span class="src">Mindbody 2025 State of the Industry, 1,421 operators</span></div>
+    <div class="stat rv"><b data-count="89">0<small>%</small></b><p>of people say video quality affects how much they trust a brand.</p><span class="src">Wyzowl State of Video Marketing 2026</span></div>
+    <div class="stat rv"><b data-count="52">0<small>%</small></b><p>of gym searches happen after hours, and more than half of US fitness inquiries never get a reply.</p><span class="src">Keepme, US fitness lead conversion research</span></div>
+  </div>
+</section>
+
+<!-- ============ 02 STORY: paper, the arc in their own words ============ -->
+<style>
+.ed{background:var(--paper);color:#5E5850}.ed h2,.ed h3{color:var(--ink)}.ed h2 em,.ed h3 em{color:var(--wood)}.ed .lbl{color:var(--copper-d)}.ed .lead{color:#5E5850}.ed .lead b{color:var(--ink)}
+.gap{padding:clamp(90px,11vw,170px) var(--pad);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,110px)}
+.gap-l{align-self:start;position:sticky;top:110px}
+.gap h2{font-size:clamp(54px,7vw,116px)}
+.rep{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 26px;align-items:end;padding-bottom:30px;border-bottom:1px solid var(--rule)}
+.rep b{font:400 clamp(120px,15vw,260px)/.76 var(--d);color:var(--ink);letter-spacing:-.03em}
+.rep .k{display:block;font:400 9px/1 var(--m);letter-spacing:.28em;text-transform:uppercase;color:var(--copper-d);margin-bottom:12px}
+.rep p{margin:0 0 8px;color:var(--ink);font-weight:400;max-width:24ch}
+.rows{margin:0;padding:0;list-style:none}
+.row{display:grid;grid-template-columns:minmax(120px,170px) minmax(0,1fr);gap:8px 28px;padding:32px 0;border-bottom:1px solid var(--rule)}
+.row>b{font:400 clamp(44px,4.4vw,72px)/.85 var(--d);color:var(--ink);font-style:italic}
+.row blockquote{margin:0;font:400 clamp(24px,2.2vw,34px)/1.15 var(--d);color:var(--ink)}
+.row small{display:block;margin-top:12px;font:400 8.5px/1 var(--m);letter-spacing:.26em;text-transform:uppercase;color:#8A8176}
+.row.end blockquote{color:var(--copper-d);font-style:italic}
+.ed .btn{color:var(--ink);border-color:var(--ink)}.ed .btn:hover{color:var(--copper-d);border-color:var(--copper-d)}
+.ed .btn.solid{background:var(--ink);color:var(--white);border-color:var(--ink)}.ed .btn.solid:hover{background:var(--copper-d);border-color:var(--copper-d)}
+@media(max-width:900px){.gap{grid-template-columns:1fr}.gap-l{position:static}.row{grid-template-columns:1fr}}
+</style>
+<section class="ed" id="story">
+  <div class="gap">
+    <div class="gap-l rv">
+      <p class="lbl">02 · The story</p>
+      <h2>Built the hard way. <em>Rebuilt to a higher standard.</em></h2>
+      <p class="lead">Legacy Performance Institute is the next chapter for our Del Mar and San Diego facilities: <b>the same community, rebuilt to a world-class standard.</b></p>
+      <div style="margin-top:34px"><button class="btn solid" type="button" data-film data-track="story_film">▶ Watch the film</button></div>
+    </div>
+    <div>
+      <div class="rep rv">
+        <b>12.18</b>
+        <div><span class="k">The reveal</span><p>The day the standard got a new name.</p></div>
+      </div>
+      <ul class="rows">
+        <li class="row rv"><b>Scott</b><div><blockquote>“It was the first time that I realized that nobody was coming to save me.”</blockquote><small>Co-Owner</small></div></li>
+        <li class="row rv"><b>Tony</b><div><blockquote>“Plan A has to work. So I put myself in the corner and I made it work.”</blockquote><small>General Manager</small></div></li>
+        <li class="row rv"><b>Chris</b><div><blockquote>“World class means high standards. Our community is everything.”</blockquote><small>Co-Owner</small></div></li>
+        <li class="row end rv"><b>Legacy</b><div><blockquote>New facility. Same standards. This is Legacy.</blockquote></div></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- TRAINERS -->
-<section class="sec alt" id="trainers">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <div class="label rv">02 · For Trainers</div>
-        <h2 class="big rv">Bring your business. <em>We'll help you build it.</em></h2>
-        <p class="lede rv">Legacy is home to independent trainers who run their own businesses, under one world-class roof, with the mentorship and community to grow faster than you could alone.</p>
-        <ul class="list">
-          <li class="rv"><span class="n">01</span><div><h4>You own it.</h4><p>Your clients, your brand, your schedule. You set your rates and your hours, and you build a business that's yours.</p></div></li>
-          <li class="rv"><span class="n">02</span><div><h4>Weekly Business Class.</h4><p>Every week at both facilities: the business side of training, from getting clients to keeping them and growing your income.</p></div></li>
-          <li class="rv"><span class="n">03</span><div><h4>Real mentorship.</h4><p>Learn from owners and trainers who built full businesses from the ground up, and who want to see you do the same.</p></div></li>
-          <li class="rv"><span class="n">04</span><div><h4>A world-class facility.</h4><p>A space your clients will want to show up to, in Del Mar and San Diego.</p></div></li>
-          <li class="rv"><span class="n">05</span><div><h4>A community that raises the bar.</h4><p>Train beside independent professionals who hold the same standard you do.</p></div></li>
-        </ul>
-        <div class="pull rv">
-          <blockquote>“You can set your own rates. You set your own hours. You can finally charge the prices that you know you're worth.”</blockquote>
-          <cite>Tony · General Manager</cite>
-        </div>
-      </div>
-      <figure class="media rv">
-        <img src="/assets/img/trainer.jpg" alt="A Legacy trainer on the gym floor" loading="lazy">
-        <figcaption>What makes a Legacy trainer? Somebody who wants more.</figcaption>
-      </figure>
+<!-- ============ 03 THE FACILITY: pinned exhibition ============ -->
+<style>
+.work{position:relative;background:var(--black)}
+.wk-pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.wk-track{display:flex;align-items:center;gap:clamp(18px,2.4vw,40px);height:100%;padding:0 var(--pad);width:max-content;will-change:transform}
+.wk-head{flex:none;width:min(560px,42vw);align-self:center;padding-right:clamp(20px,4vw,70px)}
+.wk-head h2{font-size:clamp(58px,7vw,120px)}
+.wk-head .hint{margin-top:30px;display:flex;align-items:center;gap:14px;color:var(--dim)}
+.wk-head .hint:after{content:"";width:80px;height:1px;background:var(--copper)}
+.wk{flex:none;margin:0;position:relative;overflow:hidden;background:var(--surface);aspect-ratio:var(--a)}
+.wk>img,.wk>video{position:absolute;inset:0;width:118%;max-width:none;height:100%;left:-9%;object-fit:cover;transform:translate3d(var(--px,0px),0,0)}
+.wk figcaption{position:absolute;left:0;bottom:-30px;display:flex;gap:16px;white-space:nowrap}
+.wk figcaption span:first-child{color:var(--copper-l)}
+.wk-full{height:100svh!important;margin:0 clamp(20px,4vw,60px)}
+.wk-full figcaption{bottom:auto;top:calc(50% - 6px);left:auto;right:-140px;transform:rotate(90deg);transform-origin:0 0}
+.wk-end{flex:none;width:min(440px,40vw);padding-left:clamp(20px,3vw,40px)}
+.wk-end p{font:400 clamp(40px,4vw,64px)/.95 var(--d);color:var(--white);margin:0}
+.wk-end p span{color:var(--copper-l);font-style:italic}
+.wk-count{position:absolute;right:var(--pad);bottom:28px;font:400 10px/1 var(--m);letter-spacing:.3em;color:var(--stone);font-variant-numeric:tabular-nums}
+.wk-bar{position:absolute;left:var(--pad);right:calc(var(--pad) + 90px);bottom:32px;height:1px;background:var(--line2)}.wk-bar i{position:absolute;inset:0;background:var(--copper);transform-origin:0 50%;transform:scaleX(var(--wp,0))}
+.work.swipe{height:auto!important;padding:clamp(80px,12vw,120px) 0}
+.work.swipe .wk-pin{position:relative;height:auto;overflow:visible}
+.work.swipe .wk-track{transform:none!important;width:auto;height:auto;overflow-x:auto;scroll-snap-type:x mandatory;align-items:flex-end;padding-bottom:50px;scrollbar-width:none}
+.work.swipe .wk-track::-webkit-scrollbar{display:none}
+.work.swipe .wk{height:56svh!important;scroll-snap-align:center;margin:0!important;align-self:flex-end!important}.work.swipe .wk-full{height:56svh!important;margin:0}
+.work.swipe .wk-full figcaption{transform:none;top:auto;bottom:-30px;left:0;right:auto}
+.work.swipe .wk-head{position:absolute;left:0;right:0;top:-10px;width:auto;padding:0 var(--pad)}
+.work.swipe .wk-head h2{font-size:clamp(50px,12vw,88px)}
+.work.swipe .wk-track{padding-top:calc(var(--hh,260px) + 30px)}
+.work.swipe .wk-count,.work.swipe .wk-bar{display:none}
+.work.swipe .wk-end{width:76vw}
+</style>
+<section class="work" id="work" aria-label="03 · The facility">
+  <div class="wk-pin">
+    <div class="wk-track" id="wkTrack">
+      <div class="wk-head"><p class="lbl">03 · The facility</p><h2>World-class <em>facility.</em></h2><p class="cap hint">Every frame from the Legacy launch film</p></div>
+      <figure class="wk" style="--a:.5625;height:84svh"><video data-src="/assets/media/reel.mp4" poster="/assets/media/reel-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><figcaption class="cap"><span>The film</span><span>Launch cut</span></figcaption></figure>
+      <figure class="wk" style="--a:1.778;height:52svh;align-self:flex-start;margin-top:13svh"><img src="/assets/media/exterior-800.webp" srcset="/assets/media/exterior-800.webp 800w, /assets/media/exterior-1280.webp 1280w" sizes="95vh" alt="The Legacy Performance Institute building" width="1280" height="720" decoding="async" loading="lazy"><figcaption class="cap"><span>The building</span><span>Legacy</span></figcaption></figure>
+      <figure class="wk" style="--a:.8;height:70svh;align-self:flex-end;margin-bottom:10svh"><img src="/assets/media/dumbbells-800.webp" srcset="/assets/media/dumbbells-800.webp 800w, /assets/media/dumbbells-1280.webp 1280w" sizes="60vh" alt="Rows of dumbbells on the gym floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 50%"><figcaption class="cap"><span>The floor</span><span>Strength</span></figcaption></figure>
+      <figure class="wk" style="--a:.667;height:80svh"><img src="/assets/media/ropes-800.webp" srcset="/assets/media/ropes-800.webp 800w, /assets/media/ropes-1280.webp 1280w" sizes="55vh" alt="A trainer working battle ropes" width="1280" height="720" decoding="async" loading="lazy" style="object-position:42% 50%"><figcaption class="cap"><span>Conditioning</span><span>Training</span></figcaption></figure>
+      <figure class="wk" style="--a:1.778;height:50svh;align-self:flex-start;margin-top:16svh"><img src="/assets/media/sign-800.webp" srcset="/assets/media/sign-800.webp 800w, /assets/media/sign-1280.webp 1280w" sizes="90vh" alt="The Legacy Performance Institute wall sign" width="1280" height="720" decoding="async" loading="lazy"><figcaption class="cap"><span>The mark</span><span>New walls</span></figcaption></figure>
+      <figure class="wk wk-full" style="--a:1.5"><img src="/assets/media/community-800.webp" srcset="/assets/media/community-800.webp 800w, /assets/media/community-1280.webp 1280w" sizes="150vh" alt="The Legacy community of trainers" width="1280" height="720" decoding="async" loading="lazy"><figcaption class="cap"><span>The community</span><span>Legacy trainers</span></figcaption></figure>
+      <figure class="wk" style="--a:.667;height:72svh;align-self:flex-end;margin-bottom:10svh"><img src="/assets/media/wallball-800.webp" srcset="/assets/media/wallball-800.webp 800w, /assets/media/wallball-1280.webp 1280w" sizes="50vh" alt="Clients training with intensity" width="1280" height="720" decoding="async" loading="lazy" style="object-position:55% 40%"><figcaption class="cap"><span>Intensity</span><span>Training</span></figcaption></figure>
+      <figure class="wk" style="--a:1.2;height:78svh"><img src="/assets/media/flag-800.webp" srcset="/assets/media/flag-800.webp 800w, /assets/media/flag-1280.webp 1280w" sizes="95vh" alt="The gym floor with an American flag" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 50%"><figcaption class="cap"><span>The room</span><span>Before open</span></figcaption></figure>
+      <div class="wk-end"><p>World-class trainers. World-class facility. <span>World-class standards.</span></p></div>
     </div>
-
-    <div class="formblock" id="tour">
-      <div class="rv">
-        <div class="label">Book a private tour</div>
-        <h3>See where your business grows next.</h3>
-        <p>Walk the floor, meet the team and find out how trainers build their businesses at Legacy. Rates and availability are shared on your tour.</p>
-        <p class="note">Del Mar · San Diego</p>
-      </div>
-      <div class="formwrap rv" data-form="trainer" data-interest="trainer-tour"></div>
-    </div>
+    <div class="wk-bar" aria-hidden="true"><i></i></div><div class="wk-count" aria-hidden="true" id="wkCount">01 / 08</div>
   </div>
 </section>
 
-<!-- CLIENTS -->
-<section class="sec" id="find-a-trainer">
-  <div class="wrap">
-    <div class="label rv">03 · Find a Trainer</div>
-    <h2 class="big rv">Find your trainer. <em>Train at the standard.</em></h2>
-    <p class="lede rv">Every Legacy trainer runs their own business, so they're invested in your results. Tell us your goal and we'll match you with the right coach.</p>
-
-    <div class="steps">
-      <div class="step rv"><div class="n">01</div><h4>Tell us your goal.</h4><p>Strength, weight loss, performance, mobility: whatever you're working toward.</p></div>
-      <div class="step rv"><div class="n">02</div><h4>Get matched.</h4><p>We pair you with a Legacy trainer who fits your goal, your schedule and your location.</p></div>
-      <div class="step rv"><div class="n">03</div><h4>Start training.</h4><p>Train in Del Mar or San Diego, in a facility built to a world-class standard.</p></div>
+<!-- ============ 04 SIGNATURE: one roof becomes everything a trainer needs ============ -->
+<style>
+.ev{position:relative;height:460svh;background:var(--black)}
+.ev-stage{position:sticky;top:0;height:100svh;overflow:hidden;isolation:isolate}
+.ev-bg{position:absolute;left:0;top:50%;white-space:nowrap;font:400 clamp(150px,22vw,380px)/.8 var(--d);font-style:italic;color:transparent;-webkit-text-stroke:1px #2A2620;transform:translate3d(var(--bx,0),-50%,0);z-index:-2;pointer-events:none;opacity:var(--bo,0)}
+.evA{position:absolute;inset:0;z-index:3;clip-path:inset(var(--at,0px) var(--ar,0px) var(--ab,0px) var(--al,0px));transform-origin:var(--cx) var(--cy);transform:scale(var(--cs,1))}
+.evA>img,.evA>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 45%}
+.evA .reelv{opacity:var(--ro,0);object-position:50% 50%}
+.evA:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,14,.88),rgba(13,13,14,.3) 60%,rgba(13,13,14,.12)),linear-gradient(0deg,rgba(13,13,14,.88),rgba(13,13,14,0) 40%);opacity:var(--ao,1);pointer-events:none}
+.ev-reelui{position:absolute;z-index:4;left:0;top:0;pointer-events:none;opacity:var(--ro,0)}
+.ev-reelui:before{content:"";position:absolute;left:10px;right:10px;top:10px;height:2px;background:rgba(255,255,255,.35)}
+.ev-reelui:after{content:"";position:absolute;left:10px;top:10px;height:2px;width:calc((100% - 20px)*var(--rp,.3));background:#fff}
+.ev-reelui .cap{position:absolute;left:0;top:calc(100% + 12px);color:var(--copper-l)}
+.ev-a{position:absolute;left:0;top:0;z-index:2;opacity:0;will-change:transform,opacity;background:var(--surface)}
+.ev-a>img{width:100%;height:100%;object-fit:cover}
+.ev-a .cap{position:absolute;left:0;top:calc(100% + 10px);color:var(--stone);white-space:nowrap;opacity:var(--lo,0);transition:opacity .5s}
+.frag{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:7px;padding:7px 8px;background:linear-gradient(180deg,rgba(0,0,0,.65),rgba(0,0,0,0));opacity:0;transition:opacity .5s}
+.frag i{width:14px;height:14px;border-radius:50%;background:conic-gradient(var(--copper-l),var(--copper),var(--white),var(--copper-l));flex:none}
+.frag s{height:4px;width:38%;background:rgba(255,255,255,.6);text-decoration:none}
+.ph2 .frag{opacity:1}
+.sbars{position:absolute;left:6px;right:6px;top:6px;display:flex;gap:3px}.sbars i{flex:1;height:2px;background:rgba(255,255,255,.4)}.sbars i:first-child{background:#fff}
+.ev-a.br{background:#0b0b0c;border:1px solid var(--line2)}
+.bw-bar{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.bw-bar i{width:7px;height:7px;border-radius:50%;background:#2c2c2c;flex:none}
+.bw-bar span{margin-left:8px;flex:1;background:#151517;border:1px solid var(--line);padding:4px 8px;font:400 11px/1 var(--s);color:var(--stone);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev-a.br>img{height:calc(100% - 32px)}
+.ev-a.gp{background:var(--char);border:1px solid var(--line2);display:flex;flex-direction:column;padding:10px;gap:8px}
+.gp .gimg{flex:1;min-height:0;overflow:hidden}.gp .gimg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.gp p{margin:0;font-size:13px;color:var(--white);line-height:1.3}.gp p small{display:block;color:var(--stone);font-size:11px}
+.gp .wk-tag{font:400 8px/1 var(--m);letter-spacing:.24em;text-transform:uppercase;color:var(--copper-l)}
+.ev-lines{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+.ev-lines line{stroke:var(--copper);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:var(--ld,1);opacity:.65}
+.ev-lines circle{fill:var(--copper-l);opacity:calc(1 - var(--ld,1))}
+.ev-title{position:absolute;z-index:6;left:var(--pad);top:clamp(110px,20vh,200px);max-width:min(760px,60vw);opacity:var(--to,1);transform:translate3d(0,var(--ty,0),0)}
+.ev-title h2{font-size:clamp(58px,8vw,136px)}
+.ev-title .lead{color:var(--white);opacity:.85}
+.ev-cap{position:absolute;z-index:6;left:var(--pad);bottom:clamp(60px,10vh,110px);width:min(330px,25vw)}
+.ev-cap .rail{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:22px}.ev-cap .rail i{height:2px;background:var(--line2);position:relative;overflow:hidden}.ev-cap .rail i:after{content:"";position:absolute;inset:0;background:var(--copper);transform:scaleX(var(--f,0));transform-origin:0 50%}
+.ev-steps{position:relative;min-height:160px}
+.ev-step{position:absolute;inset:0 0 auto;opacity:0;transform:translateY(14px);transition:opacity .5s var(--e),transform .5s var(--e)}
+.ev-step.on{opacity:1;transform:none}
+.ev-step i{display:block;font:400 9px/1 var(--m);letter-spacing:.3em;color:var(--copper-l);font-style:normal;margin-bottom:12px}
+.ev-step p{margin:12px 0 0;font-size:16px;color:var(--stone)}
+.ev-step.sum p{font:400 26px/1.15 var(--d);color:var(--white)}
+.flow-all{list-style:none;padding:0;margin:0}
+@media(max-width:760px){
+  .ev{height:420svh}
+  .ev-title{top:92px;right:var(--pad);max-width:none}.ev-title h2{font-size:clamp(50px,14vw,78px)}.ev-title .lead{font-size:16px}
+  .ev-cap{left:var(--pad);right:var(--pad);bottom:28px;width:auto;background:linear-gradient(0deg,rgba(13,13,14,.96) 60%,rgba(13,13,14,0));padding-top:40px}
+  .ev-steps{min-height:124px}.ev-step p{font-size:14px}.ev-step h3{font-size:26px}
+  .ev-a .cap{display:none}
+}
+@media(min-width:761px) and (max-aspect-ratio:19/20){.ev-cap{left:var(--pad);right:var(--pad);bottom:36px;width:auto}.ev-steps{min-height:110px}.ev-title{max-width:none;right:var(--pad)}}
+.rm .ev,.lite .ev{height:auto}.rm .ev-stage,.lite .ev-stage{position:relative;height:100svh;min-height:640px}
+.rm .ev-cap,.lite .ev-cap{display:none}
+.rm .flow-all,.lite .flow-all{position:static!important;width:auto!important;height:auto!important;clip:auto!important;white-space:normal!important;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;padding:40px var(--pad) 90px;border-top:1px solid var(--line)}
+.rm .flow-all b,.lite .flow-all b{display:block;font:400 26px/1 var(--d);color:var(--white);margin-bottom:8px}
+@media(max-width:760px){.rm .flow-all,.lite .flow-all{grid-template-columns:1fr}}
+</style>
+<section class="ev" id="every" aria-labelledby="evH">
+  <div class="ev-stage" id="evStage">
+    <div class="ev-bg" aria-hidden="true">Bring your business.</div>
+    <svg class="ev-lines" id="evLines" aria-hidden="true"></svg>
+    <div class="evA" id="evA" aria-hidden="true">
+      <img src="/assets/media/sign-1280.webp" srcset="/assets/media/sign-800.webp 800w, /assets/media/sign-1280.webp 1280w" sizes="100vw" alt="" loading="lazy" width="1280" height="720">
+      <video class="shootv" data-src="/assets/video/hero-loop.mp4" data-src-m="/assets/media/hero-720.mp4" muted loop playsinline preload="none"></video>
+      <video class="reelv" data-src="/assets/media/reel.mp4" poster="/assets/media/reel-poster.jpg" muted loop playsinline preload="none"></video>
     </div>
+    <div class="ev-reelui" id="evReelUI" aria-hidden="true"><span class="cap">Your business · 9:16</span></div>
 
-    <div class="chips rv">
-      <span>Strength &amp; Conditioning</span><span>Weight Loss</span><span>Nutrition Coaching</span><span>Mobility</span>
-      <span>Sports Performance</span><span>Bodybuilding</span><span>Functional Training</span><span>Senior Fitness</span>
+    <div class="ev-a" data-k="p1" aria-hidden="true"><img src="/assets/media/trainer-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:52% 35%"><div class="frag"><i></i><s></s></div><span class="cap">Your clients</span></div>
+    <div class="ev-a" data-k="p2" aria-hidden="true"><img src="/assets/media/coaching-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:60% 50%"><div class="frag"><i></i><s></s></div><span class="cap">Coaching</span></div>
+    <div class="ev-a" data-k="p3" aria-hidden="true"><img src="/assets/media/laugh-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 45%"><div class="frag"><i></i><s></s></div><span class="cap">Community</span></div>
+    <div class="ev-a" data-k="s3" aria-hidden="true"><img src="/assets/media/sled-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:30% 50%"><div class="sbars"><i></i><i></i><i></i></div></div>
+    <div class="ev-a" data-k="s2" aria-hidden="true"><img src="/assets/media/ropes-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:42% 50%"><div class="sbars"><i></i><i></i><i></i></div></div>
+    <div class="ev-a" data-k="s1" aria-hidden="true"><img src="/assets/media/wallball-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy" style="object-position:55% 40%"><div class="sbars"><i></i><i></i><i></i></div><span class="cap">Your brand</span></div>
+    <div class="ev-a br" data-k="web" aria-hidden="true"><div class="bw-bar"><i></i><i></i><i></i><span>legacyperformanceinstitute.com</span></div><img src="/assets/media/web-legacy-1-800.webp" srcset="/assets/media/web-legacy-1-800.webp 800w, /assets/media/web-legacy-1-1456.webp 1456w" sizes="40vw" alt="" width="1456" height="815" decoding="async" loading="lazy"><span class="cap">Get found</span></div>
+    <div class="ev-a gp" data-k="gp" aria-hidden="true"><div class="gimg"><img src="/assets/media/community-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy"></div><p><span class="wk-tag">● Every week</span><br>Business Class<small>Both facilities</small></p><span class="cap">Business Class</span></div>
+
+    <div class="ev-title" id="evTitle">
+      <p class="lbl">04 · For trainers</p>
+      <h2 id="evH">One roof. <em>Everything you need to grow.</em></h2>
+      <p class="lead">Your business, your clients, your rates, backed by a world-class facility, weekly Business Class, mentorship and a community that raises the bar.</p>
     </div>
+    <div class="ev-cap" aria-hidden="true">
+      <div class="rail" id="evRail"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="ev-steps">
+        <div class="ev-step on"><i>01 / 05</i><h3>You own it</h3><p>Set your rates. Set your hours. Charge what you know you're worth. Your clients stay yours.</p></div>
+        <div class="ev-step"><i>02 / 05</i><h3>Weekly Business Class</h3><p>Every week at both facilities: getting clients, keeping them and growing your income.</p></div>
+        <div class="ev-step"><i>03 / 05</i><h3>Real mentorship</h3><p>Learn from owners and trainers who built full businesses from the ground up.</p></div>
+        <div class="ev-step"><i>04 / 05</i><h3>A world-class facility</h3><p>A room your clients want to show up to, in Del Mar and San Diego.</p></div>
+        <div class="ev-step"><i>05 / 05</i><h3>A community that raises the bar</h3><p>Independent professionals who hold the same standard you do.</p></div>
+        <div class="ev-step sum"><i>Legacy</i><p>Bring your business. We'll help you build it.</p></div>
+      </div>
+    </div>
+  </div>
+  <ol class="flow-all sr">
+    <li><b>You own it</b>Set your rates. Set your hours. Charge what you know you're worth. Your clients stay yours.</li>
+    <li><b>Weekly Business Class</b>Every week at both facilities: getting clients, keeping them and growing your income.</li>
+    <li><b>Real mentorship</b>Learn from owners and trainers who built full businesses from the ground up.</li>
+    <li><b>A world-class facility</b>A room your clients want to show up to, in Del Mar and San Diego.</li>
+    <li><b>A community that raises the bar</b>Independent professionals who hold the same standard you do.</li>
+  </ol>
+</section>
 
-    <div class="clientgrid">
-      <img class="rv" src="/assets/img/client-session.jpg" alt="Trainers and clients training together at Legacy" loading="lazy">
-      <div class="daypass rv">
-        <div>
-          <div class="label">Try it first</div>
-          <h3>Train at Legacy for a day.</h3>
-          <p>Not ready to commit? Grab a day pass and see the standard for yourself.</p>
+<!-- ============ 05 TWO LOCATIONS: one frame, two rooms ============ -->
+<style>
+.studio{padding:clamp(100px,12vw,180px) 0 clamp(80px,10vw,140px)}
+.st-head{padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:40px;align-items:end}
+.st-head h2{font-size:clamp(54px,7.6vw,128px)}
+.split{position:relative;height:min(94svh,980px);margin-top:clamp(50px,6vw,90px);overflow:hidden;--s:50%}
+.pane{position:absolute;inset:0;overflow:hidden}
+.pane>img{position:absolute;top:-3%;height:106%;width:72%;max-width:none;object-fit:cover;transform:translate3d(var(--pp,0px),0,0)}.pane.a>img{left:-3%}.pane.b>img{left:31%}
+.pane.a{clip-path:inset(0 calc(100% - var(--s)) 0 0)}
+.pane.b{clip-path:inset(0 0 0 var(--s))}
+.pane:after{content:"";position:absolute;inset:0;pointer-events:none}
+.pane.a:after{background:linear-gradient(0deg,rgba(13,13,14,.92),rgba(13,13,14,0) 55%),linear-gradient(90deg,rgba(13,13,14,.55),rgba(13,13,14,0) 50%)}
+.pane.b:after{background:linear-gradient(0deg,rgba(13,13,14,.92),rgba(13,13,14,0) 55%),linear-gradient(270deg,rgba(13,13,14,.6),rgba(13,13,14,0) 50%)}
+.seam{position:absolute;top:0;bottom:0;left:var(--s);width:1px;background:var(--copper);z-index:3}
+.seam:before,.seam:after{content:"";position:absolute;left:-4px;width:9px;height:9px;border:1px solid var(--copper);background:var(--black);transform:rotate(45deg)}.seam:before{top:24px}.seam:after{bottom:24px}
+.pt{position:absolute;z-index:2;bottom:clamp(30px,5vw,64px);max-width:440px}
+.pane.a .pt{left:var(--pad)}.pane.b .pt{right:var(--pad);text-align:right}
+.pt .k2{font:400 9px/1.4 var(--m);letter-spacing:.26em;text-transform:uppercase;color:var(--copper-l);margin:0 0 14px}
+.pt h3{font-size:clamp(40px,4.4vw,70px);line-height:.9}
+.pt ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:6px}.pt li{color:var(--white);font-weight:400;font-size:15px}
+.pt li a{color:var(--white);text-decoration-color:var(--copper);text-underline-offset:4px}
+.pane.a .pt li:before{content:"— ";color:var(--copper)}.pane.b .pt li:after{content:" —";color:var(--copper)}
+.big{position:absolute;z-index:1;top:clamp(20px,3vw,40px);font:400 clamp(80px,9.6vw,180px)/.8 var(--d);font-style:italic;color:rgba(242,239,233,.06);-webkit-text-stroke:1px rgba(242,239,233,.26);pointer-events:none;white-space:nowrap}
+.pane.a .big{left:var(--pad)}.pane.b .big{right:var(--pad)}
+.film{display:flex;gap:clamp(10px,1.4vw,20px);padding:clamp(40px,5vw,70px) var(--pad) 0;align-items:flex-start}
+.film figure{margin:0;flex:1 1 0;overflow:hidden;aspect-ratio:2/3;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--e)}
+.film.in figure{clip-path:inset(0)}
+.film figure:nth-child(2){margin-top:9%;transition-delay:.08s}.film figure:nth-child(3){margin-top:3%;transition-delay:.16s}.film figure:nth-child(4){margin-top:12%;transition-delay:.24s}.film figure:nth-child(5){transition-delay:.32s;margin-top:5%}.film figure:nth-child(6){margin-top:14%;transition-delay:.4s}
+.film img{width:100%;height:100%;object-fit:cover}
+.film-cap{padding:28px var(--pad) 0;color:var(--dim)}
+@media(max-width:860px){
+  .st-head{grid-template-columns:1fr}
+  .split{height:auto;overflow:visible;--s:50%}
+  .pane{position:relative;height:78svh;clip-path:none!important}.pane>img,.pane.a>img,.pane.b>img{left:-6%;width:112%}
+  .pane+.pane{margin-top:10px}
+  .seam{display:none}.pane.b .pt{text-align:left;left:var(--pad);right:var(--pad)}.pane.b .big{right:auto;left:var(--pad)}
+  .pane.b .pt li:after{content:none}.pane.b .pt li:before{content:"— ";color:var(--copper)}
+  .film{flex-wrap:wrap}.film figure{flex:1 1 30%}.film figure:nth-child(n){margin-top:0}
+}
+.rm .film figure,.lite .film figure{clip-path:none}
+</style>
+<section class="studio" id="studio">
+  <div class="st-head">
+    <div class="rv"><p class="lbl">05 · Two locations</p><h2>Del Mar. San Diego. <em>One standard.</em></h2></div>
+    <p class="lead rv" style="margin:0">Train, coach or build your business at either facility. VIP members get 24-hour access.</p>
+  </div>
+  <div class="split" id="split">
+    <div class="pane a"><img src="/assets/media/floor-dark-1280.webp" srcset="/assets/media/floor-dark-800.webp 800w, /assets/media/floor-dark-1280.webp 1280w" sizes="(max-width:860px) 100vw, 70vw" alt="Legacy training floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:50% 50%">
+      <span class="big" aria-hidden="true">Del Mar</span>
+      <div class="pt"><p class="k2">12264 El Camino Real, Suite 60 · San Diego, CA 92130</p><h3>Legacy Del Mar</h3><ul><li>Daily 5 AM – 10 PM</li><li>24/7 VIP access</li><li><a href="tel:+18585045852">(858) 504-5852</a></li></ul></div></div>
+    <div class="pane b"><img src="/assets/media/dumbbells-1280.webp" srcset="/assets/media/dumbbells-800.webp 800w, /assets/media/dumbbells-1280.webp 1280w" sizes="(max-width:860px) 100vw, 70vw" alt="Legacy San Diego training floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:45% 50%">
+      <span class="big" aria-hidden="true">San Diego</span>
+      <div class="pt"><p class="k2">4030B Sports Arena Blvd · San Diego, CA 92110</p><h3>Legacy San Diego</h3><ul><li>Mon–Fri 6 AM – 9 PM · Sat–Sun 8 AM – 6 PM</li><li>24/7 VIP access</li><li><a href="tel:+16196433985">(619) 643-3985</a></li></ul></div></div>
+    <div class="seam" aria-hidden="true"></div>
+  </div>
+  <div class="film" id="film">
+    <figure><img src="/assets/media/trainer-800.webp" alt="A Legacy trainer" width="1280" height="720" decoding="async" loading="lazy" style="object-position:52% 35%"></figure>
+    <figure><img src="/assets/media/wallball-800.webp" alt="Training at Legacy" width="1280" height="720" decoding="async" loading="lazy" style="object-position:62% 40%"></figure>
+    <figure><img src="/assets/media/ropes-800.webp" alt="Battle ropes" width="1280" height="720" decoding="async" loading="lazy" style="object-position:42% 50%"></figure>
+    <figure><img src="/assets/media/coaching-800.webp" alt="Coaching on the floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:62% 50%"></figure>
+    <figure><img src="/assets/media/sled-800.webp" alt="Sled work" width="1280" height="720" decoding="async" loading="lazy" style="object-position:32% 50%"></figure>
+    <figure><img src="/assets/media/laugh-800.webp" alt="Trainers at Legacy" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 45%"></figure>
+  </div>
+  <p class="cap film-cap">From the Legacy launch film</p>
+</section>
+
+<!-- ============ 06 GET FOUND: the Legacy site ============ -->
+<style>
+#web{background:var(--surface);border-block:1px solid var(--line);padding:clamp(100px,12vw,180px) var(--pad) clamp(80px,9vw,140px);overflow:hidden}
+.web-h{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.case{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;align-items:center;margin-top:clamp(80px,9vw,150px);perspective:1800px}
+.case .dev{grid-column:1/10;grid-row:1;transform-style:preserve-3d;transform:rotateX(var(--rx,16deg)) rotateY(var(--ry,-10deg)) translate3d(0,var(--dy,40px),0);transform-origin:50% 100%;will-change:transform}
+.case .bw{display:block;text-decoration:none;border:1px solid var(--line2);background:#0b0b0c;box-shadow:0 60px 120px -40px rgba(0,0,0,.9)}
+.case .bw:hover{border-color:var(--copper)}
+.case .bw-bar{padding:12px 14px;gap:8px}.case .bw-bar i{width:9px;height:9px}.case .bw-bar span{font-size:13px;padding:6px 10px}
+.vp{position:relative;aspect-ratio:1456/815;overflow:hidden}
+.vp .pg{position:absolute;left:0;right:0;top:0;transform:translate3d(0,var(--sc,0%),0)}
+.vp .pg img{width:100%;height:auto}
+.case .txt{grid-column:9/13;grid-row:1;position:relative;z-index:2;align-self:end;margin-bottom:-30px;background:var(--surface);padding:28px 0 0 28px;border-top:1px solid var(--copper)}
+.case .no{display:block;font:400 clamp(90px,10vw,170px)/.75 var(--d);font-style:italic;color:transparent;-webkit-text-stroke:1px var(--copper);margin-bottom:18px}
+.case h3{font-size:clamp(36px,3.4vw,54px);line-height:.95}
+.case p{margin:14px 0 0;font-size:16px}
+.case .go{display:inline-block;margin-top:16px;font:400 9px/1 var(--m);letter-spacing:.24em;text-transform:uppercase;color:var(--copper-l);text-decoration:none;border-bottom:1px solid var(--copper-d);padding-bottom:6px}
+@media(max-width:900px){.web-h{grid-template-columns:1fr}.case .dev{grid-column:1/-1}.case .txt{grid-column:1/-1;grid-row:2;margin:0;padding:26px 0 0}}
+.rm .case .dev,.lite .case .dev{transform:none!important}
+</style>
+<section id="web">
+  <div class="web-h rv"><div><p class="lbl">06 · Get found</p><h2>Clients find you <em>here too.</em></h2></div>
+  <p class="lead" style="margin:0">Legacy trainers can be featured on legacyperformanceinstitute.com, where clients look for personal trainers in Del Mar and San Diego.</p></div>
+  <div class="case" data-case>
+    <div class="dev"><a class="bw" href="https://legacyperformanceinstitute.com/coaches" target="_blank" rel="noopener" aria-label="Legacy Performance Institute coaches, live site"><div class="bw-bar"><i></i><i></i><i></i><span>legacyperformanceinstitute.com</span></div>
+      <div class="vp"><div class="pg"><img src="/assets/media/web-legacy-1-800.webp" srcset="/assets/media/web-legacy-1-800.webp 800w, /assets/media/web-legacy-1-1456.webp 1456w" sizes="(max-width:900px) 100vw, 70vw" alt="Legacy Performance Institute homepage" width="1456" height="815" decoding="async" loading="lazy"><img src="/assets/media/web-legacy-2-800.webp" srcset="/assets/media/web-legacy-2-800.webp 800w, /assets/media/web-legacy-2-1456.webp 1456w" sizes="(max-width:900px) 100vw, 70vw" alt="" width="1456" height="815" decoding="async" loading="lazy" aria-hidden="true"></div></div></a></div>
+    <div class="txt"><span class="no" aria-hidden="true">LP</span><h3>Your coach page</h3><p>Both locations, every specialty and a coach page where clients can find you.</p><a class="go" href="https://legacyperformanceinstitute.com/coaches" target="_blank" rel="noopener">Meet the coaches ↗</a></div>
+  </div>
+</section>
+
+<!-- ============ 07 THE CLIENT JOURNEY (interactive) ============ -->
+<style>
+#demo{background:radial-gradient(1200px 700px at 62% 10%,#16130d 0%,var(--black) 62%);border-top:1px solid var(--line);padding:clamp(100px,12vw,170px) var(--pad)}
+.dhead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.dhead h2 em{font-style:italic;color:var(--copper-l)}
+.dctl{display:flex;gap:8px;flex-wrap:wrap}.dctl .btn{min-height:44px;padding:0 16px;font-size:10px}
+.stage{position:relative;display:grid;grid-template-columns:200px 340px minmax(0,1fr);gap:clamp(24px,4vw,72px);margin-top:60px;align-items:start}
+.sidelbl{position:absolute;top:-30px;color:var(--dim)}
+.wire{position:absolute;inset:0;pointer-events:none;z-index:5;overflow:visible;width:100%;height:100%}
+.wire path{fill:none;stroke:var(--line2);stroke-width:1;stroke-dasharray:3 5}
+.wire .hot{stroke:var(--copper);stroke-dasharray:none;stroke-width:1.5;opacity:0}
+.pkt{position:absolute;left:0;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--copper-l);box-shadow:0 0 0 4px rgba(220,192,122,.18);z-index:6;pointer-events:none}
+.rail{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2);position:sticky;top:90px}
+.rail button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:34px 1fr;gap:2px 8px;width:100%;padding:14px 0;border-bottom:1px solid var(--line2);cursor:pointer;color:var(--dim);transition:color .3s}
+.rail b{font:400 22px/1 var(--d);grid-row:span 2}.rail span{font:400 16px/1.2 var(--s);color:inherit}.rail small{font-size:12px;color:var(--dim)}
+.rail button.done{color:var(--stone)}.rail button.on{color:var(--white)}.rail button.on b{color:var(--copper)}
+.rail button:disabled{cursor:default;opacity:.45}
+.phone{position:relative;width:340px;height:700px;border-radius:52px;background:#0b0b0b;padding:11px;box-shadow:0 0 0 1px #2c2c2c,0 0 0 4px #121212,0 40px 120px -30px rgba(200,162,74,.35)}
+.scr{position:relative;width:100%;height:100%;border-radius:42px;overflow:hidden;background:#000}
+.isl{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:104px;height:30px;border-radius:20px;background:#000;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:48px;display:flex;justify-content:space-between;align-items:center;padding:4px 30px 0;font:600 14px var(--s);color:#fff;z-index:25;pointer-events:none;transition:color .3s}
+.sb.dk{color:#111}
+.view{position:absolute;inset:0;transition:transform .55s cubic-bezier(.3,.7,.1,1),opacity .4s;overflow-y:auto;scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+.view.off-r{transform:translateX(100%)}.view.off-l{transform:translateX(-28%);opacity:.3}
+.ig{background:#000;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;padding-top:48px}
+.ig-top{display:flex;justify-content:space-between;align-items:center;padding:6px 14px 10px;font:700 22px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.02em}
+.ig-top span:last-child{font-size:18px;letter-spacing:6px}
+.ig-stories{display:flex;gap:12px;padding:2px 12px 12px;border-bottom:1px solid #1d1d1d;overflow:hidden}
+.ig-stories i{flex:none;width:54px;height:54px;border-radius:50%;padding:2px;background:conic-gradient(#dcc07a,#c8a24a,#f2efe9,#dcc07a)}
+.ig-stories i b{display:block;width:100%;height:100%;border-radius:50%;border:2px solid #000;background:#222 center/cover}
+.ig-post-h{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:13px}
+.ig-av{width:32px;height:32px;border-radius:50%;background:var(--copper);display:grid;place-items:center;font:700 11px var(--s);color:#000;flex:none}
+.ig-post-h small{display:block;color:#aaa;font-size:11px}
+.ig-media{position:relative;aspect-ratio:4/5;background:#111;cursor:pointer;overflow:hidden}
+.ig-media video,.ig-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ig-media .ovl{position:absolute;left:14px;right:14px;bottom:16px;font:400 38px/.95 var(--d);color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.ig-media .ovl em{font-style:normal;color:var(--copper-l)}
+.tapme{position:absolute;top:14px;right:14px;font:600 9px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.35);padding:8px 10px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{border-color:var(--copper-l);color:var(--copper-l)}}
+.ig-cta{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#141414;font-weight:600;font-size:14px;cursor:pointer;border-bottom:1px solid #1d1d1d}
+.ig-cta:hover{background:#1c1c1c}
+.ig-act{display:flex;gap:16px;padding:10px 14px 4px;font-size:22px}
+.ig-act .hrt{cursor:pointer;transition:transform .2s}.ig-act .hrt.liked{color:#ff3b5c;transform:scale(1.2)}
+.ig-cap{padding:4px 14px 20px;font-size:13px;line-height:1.4}.ig-cap b{font-weight:600}
+.lp{background:#F2EFE9;color:#0D0D0E;padding-top:0}
+.lp-bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:52px 16px 12px;background:#F2EFE9;border-bottom:1px solid #e1dbd2}
+.lp-bar b{font:400 9px/1 var(--m);letter-spacing:.3em}.lp-bar small{display:block;font:600 7px/1 var(--s);letter-spacing:.3em;color:#8E7230}
+.lp-bar span{font:700 9px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;background:#0D0D0E;color:#F2EFE9;padding:9px 10px}
+.lp-hero{position:relative;height:330px;background:#000}
+.lp-hero img{width:100%;height:100%;object-fit:cover;opacity:.8}.lp-hero:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0))}
+.lp-hero div{position:absolute;left:16px;right:16px;bottom:18px;z-index:1}
+.lp-hero p{font:600 8px/1 var(--s);letter-spacing:.3em;text-transform:uppercase;color:#DCC07A;margin:0 0 8px}
+.lp-hero h4{font:400 42px/.88 var(--d);color:#fff;margin:0}
+.lp-body{padding:18px 16px 26px}
+.lp-body>p{font-size:14px;line-height:1.5;color:#3a3631;margin:0 0 16px}
+.lp-pts{display:grid;gap:0;border-top:1px solid #e1dbd2;margin-bottom:18px}
+.lp-pts div{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e1dbd2;font-size:13px}.lp-pts b{font:400 22px/1 var(--d);color:#8E7230;width:22px}
+.pbtn{width:100%;border:0;background:#0D0D0E;color:#F2EFE9;font:700 11px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;padding:16px;cursor:pointer}
+.pbtn:hover{background:#8E7230}
+.pbtn.pulse{animation:pb 1.6s infinite}@keyframes pb{50%{background:#8E7230}}
+.fm{padding:0 16px 26px}
+.fm h4{font:400 34px/.9 var(--d);margin:16px 0 8px}
+.fm>p{font-size:13px;color:#5E5850;margin:0 0 12px;line-height:1.45}
+.demo-note{font:600 8px/1.4 var(--s);letter-spacing:.2em;text-transform:uppercase;color:#7A6128;border:1px solid #d9c79a;background:#f4eddb;padding:8px 10px;margin-bottom:12px}
+.fm label{display:block;font:600 9px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:#5E5850;margin:12px 0 6px}
+.fm input,.fm select{width:100%;height:42px;border:1px solid #d6cfc5;background:#fff;color:#0D0D0E;font:400 16px var(--s);padding:0 10px;border-radius:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid #d6cfc5;background:#fff;color:#0D0D0E;font:500 12px/1 var(--s);padding:10px 10px;cursor:pointer}
+.chips button.on{background:#0D0D0E;color:#F2EFE9;border-color:#0D0D0E}
+.fm .pbtn{margin-top:18px}
+.sending{position:absolute;inset:0;background:rgba(245,243,240,.92);display:grid;place-items:center;font:600 10px/1 var(--s);letter-spacing:.3em;text-transform:uppercase;color:#0D0D0E;opacity:0;pointer-events:none;transition:opacity .3s;z-index:8}
+.sending.on{opacity:1}.sending i{display:block;width:34px;height:34px;margin:0 auto 14px;border:2px solid #d6cfc5;border-top-color:#8E7230;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dn-hero{position:relative;height:230px}.dn-hero img{width:100%;height:100%;object-fit:cover}
+.dn-check{position:absolute;left:16px;bottom:-22px;width:46px;height:46px;background:#0D0D0E;color:#F2EFE9;display:grid;place-items:center;font-size:20px}
+.dn{padding:36px 16px 26px}
+.dn p.k{font:600 8px/1 var(--s);letter-spacing:.3em;text-transform:uppercase;color:#8E7230;margin:0 0 10px}
+.dn h4{font:400 40px/.88 var(--d);margin:0 0 12px}
+.dn .sum{background:#e9e3d8;padding:12px 14px;font-size:13px;line-height:1.7;margin:14px 0}
+.dn ol{list-style:none;padding:0;margin:0;border-top:1px solid #e1dbd2}.dn li{display:grid;grid-template-columns:30px 1fr;padding:11px 0;border-bottom:1px solid #e1dbd2;font-size:13px}.dn li b{font:400 20px/1 var(--d);color:#8E7230}.dn li small{display:block;color:#5E5850;font-size:12px}
+.notif{position:absolute;left:8px;right:8px;top:8px;z-index:40;background:rgba(40,40,42,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:22px;padding:12px 14px;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;transform:translateY(-140%);transition:transform .6s cubic-bezier(.2,.9,.2,1.1)}
+.notif.on{transform:none}
+.notif .nh{display:flex;align-items:center;gap:8px;font-size:12px;color:#ccc}.notif .nh i{width:20px;height:20px;border-radius:5px;background:#34c759;display:grid;place-items:center;font-style:normal;font-size:11px;color:#fff}.notif .nh span{margin-left:auto}
+.notif b{display:block;font-size:14px;margin:6px 0 2px}.notif p{margin:0;font-size:13px;line-height:1.35}
+.inbox{position:relative;border:1px solid var(--line2);background:#0c0c0c;min-height:700px;display:flex;flex-direction:column;transition:border-color .5s,box-shadow .5s}
+.inbox.ping{border-color:var(--copper);box-shadow:0 0 0 1px rgba(200,162,74,.35),0 30px 90px -40px rgba(200,162,74,.5)}
+.ib-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line);font:600 10px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--white)}
+.ib-h .dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block;margin-right:10px;box-shadow:0 0 0 0 rgba(111,191,142,.6);animation:live 2s infinite}
+@keyframes live{70%{box-shadow:0 0 0 8px rgba(111,191,142,0)}}
+.ib-h .tag{color:var(--copper-l);border:1px solid var(--copper-d);padding:6px 8px;font-size:8px;letter-spacing:.2em}
+.ib-body{padding:18px;flex:1;display:flex;flex-direction:column;gap:16px}
+.wait{border:1px dashed var(--line2);padding:26px 22px}
+.wait h3{font:300 26px/1.1 var(--s);text-transform:none;color:var(--white)}
+.wait p{margin:10px 0 0;font-size:14px}
+.lead-card{display:none;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;border:1px solid var(--line2);padding:14px;background:var(--surface);animation:slide .6s cubic-bezier(.2,.8,.2,1)}
+.lead-card.on{display:grid}
+.lead-card.flash{animation:flash 1.2s var(--e)}@keyframes flash{0%{border-color:var(--copper);background:#1c170c}100%{border-color:var(--line2);background:var(--surface)}}
+@keyframes slide{from{opacity:0;transform:translateY(-14px)}}
+.lc-av{width:52px;height:52px;background:var(--copper);color:#000;display:grid;place-items:center;font:400 24px/1 var(--d)}
+.lead-card b{color:var(--white);font-weight:500;font-size:17px}.lead-card small{display:block;font-size:13px}
+.badge{font:600 9px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--green);color:var(--green);padding:7px 9px;white-space:nowrap}
+.stg{display:none}.stg.on{display:block}
+.stg p{margin:0 0 8px;font:600 9px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--dim)}
+.stg p b{color:var(--white);font-weight:600}
+.bars{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.bars i{height:3px;background:var(--line2);transition:background .5s}.bars i.on{background:var(--copper)}
+.log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;flex:1}
+.log li{display:grid;grid-template-columns:66px 22px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--white);animation:slide .5s cubic-bezier(.2,.8,.2,1)}
+.log li:first-child{background:linear-gradient(90deg,rgba(200,162,74,.12),rgba(200,162,74,0) 60%);animation:slide .5s cubic-bezier(.2,.8,.2,1),fadebg 2.4s 1s forwards}
+@keyframes fadebg{to{background-color:transparent;background-image:none}}
+.log time{font:500 11px/1.6 var(--s);color:var(--dim);font-variant-numeric:tabular-nums;letter-spacing:.05em}
+.log i{width:20px;height:20px;display:grid;place-items:center;font-style:normal;font-size:10px;border:1px solid var(--line2);color:var(--copper-l)}
+.log small{display:block;color:var(--stone);font-size:12px;margin-top:2px}
+.log .sms{display:block;margin-top:8px;background:#1d2b22;border:1px solid #2f4a39;color:#d8eadf;padding:9px 11px;font-size:13px;line-height:1.4;max-width:380px}
+.ib-f{display:grid;grid-template-columns:1fr 1fr auto;gap:0;border-top:1px solid var(--line)}
+.ib-f div{padding:14px 18px;border-right:1px solid var(--line)}.ib-f small{display:block;font:600 8px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.ib-f b{font:400 32px/1 var(--d);color:var(--white)}.ib-f b.cp{color:var(--copper-l)}
+.ib-f .btn{min-height:auto;height:100%;border:0;padding:0 18px;font-size:10px}
+.ib-f .btn:disabled{opacity:.35;cursor:default}
+@media(max-width:1180px){.stage{grid-template-columns:340px minmax(0,1fr)}.rail{grid-column:1/-1;position:static;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:0}.rail button{border-top:1px solid var(--line2);border-bottom:0;padding:12px 8px 0 0}.rail small{display:none}}
+@media(max-width:820px){.stage{grid-template-columns:1fr;justify-items:center;row-gap:56px}.inbox{width:100%;min-height:520px}.rail{grid-template-columns:repeat(5,minmax(0,1fr));width:100%}.rail button{display:block;padding:10px 4px 0 0}.rail b{display:block;font-size:20px;margin-bottom:4px}.rail span{font-size:11px;line-height:1.2;display:block}.lead-card{grid-template-columns:44px 1fr}.lead-card .badge{grid-column:1/-1;justify-self:start}.lc-av{width:44px;height:44px}.ib-f{grid-template-columns:1fr 1fr}.ib-f .btn{grid-column:1/-1;min-height:50px;border-top:1px solid var(--line)}}
+@media(max-width:380px){.phone{transform:scale(.9);transform-origin:top center;margin-bottom:-70px}}
+</style>
+
+<section id="demo">
+  <div class="dhead rv">
+    <div><p class="lbl">07 · The client journey</p><h2>Their side of the screen, <em>and yours.</em></h2>
+    <p class="lead">Tap the ad on the phone and walk through it like a new client would. Everything they do lands on the right in real time. This is the system Legacy trainers can plug their business into through Daily Grind Media, Legacy's in-house marketing team.</p></div>
+    <div class="dctl"><button class="btn solid" type="button" id="autoplay">▶ Play the full journey</button><button class="btn" type="button" id="loadSample">Load sample client</button><button class="btn" type="button" id="reset">Reset demo</button></div>
+  </div>
+  <div class="stage" id="dStage">
+    <svg class="wire" id="wire" aria-hidden="true"><path id="wireP"></path><path class="hot" id="wireH"></path></svg>
+    <ol class="rail" id="rail">
+      <li><button type="button" data-step="0" class="on"><b>01</b><span>The ad</span><small>Tap the sponsored Reel</small></button></li>
+      <li><button type="button" data-step="1"><b>02</b><span>Landing page</span><small>Built for one thing</small></button></li>
+      <li><button type="button" data-step="2"><b>03</b><span>Request</span><small>Submit the sample request</small></button></li>
+      <li><button type="button" data-step="3" disabled><b>04</b><span>Confirmed</span><small>Instant, personal text</small></button></li>
+      <li><button type="button" data-step="4"><b>05</b><span>Pipeline</span><small>Request to client</small></button></li>
+    </ol>
+    <div class="phone" id="phone" aria-label="Interactive phone demo">
+      <div class="scr" id="scr">
+        <div class="isl"></div>
+        <div class="sb" id="sb"><span id="clock">9:41</span><span>●●● ▮</span></div>
+        <div class="notif" id="notif" role="status"><div class="nh"><i>✉</i>MESSAGES<span>now</span></div><b>Coach Marcus · Legacy</b><p id="notifTxt">Hey! Got your request.</p></div>
+        <div class="view ig" id="v0">
+          <div class="ig-top"><span>Instagram</span><span>♡ ✈</span></div>
+          <div class="ig-stories"><i><b style="background-image:url(/assets/media/trainer-800.webp);background-position:52% 30%"></b></i><i><b style="background-image:url(/assets/media/wallball-800.webp);background-position:60% 30%"></b></i><i><b style="background-image:url(/assets/media/ropes-800.webp);background-position:42% 40%"></b></i><i><b style="background-image:url(/assets/media/coaching-800.webp);background-position:62% 40%"></b></i><i><b style="background-image:url(/assets/media/sled-800.webp);background-position:32% 40%"></b></i></div>
+          <div class="ig-post-h"><div class="ig-av">MR</div><div><b>coachmarcus.legacy</b><small>Sponsored</small></div><span style="margin-left:auto">•••</span></div>
+          <div class="ig-media" id="adTap" role="button" tabindex="0" aria-label="Tap the sponsored ad">
+            <img src="/assets/media/reel-poster.jpg" alt="" width="540" height="960" loading="lazy">
+            <video id="adVid" data-src="/assets/media/reel.mp4" poster="/assets/media/reel-poster.jpg" muted loop playsinline preload="none"></video>
+            <span class="tapme">Tap the ad</span>
+            <div class="ovl">Train at <em>the standard.</em></div>
+          </div>
+          <div class="ig-cta" id="adCta">Get matched <span>›</span></div>
+          <div class="ig-act"><span class="hrt" id="hrt" role="button" tabindex="0" aria-label="Like">♡</span><span>💬</span><span>✈</span></div>
+          <div class="ig-cap"><b>coachmarcus.legacy</b> Strength coaching at Legacy Performance Institute, built around your schedule. Del Mar and San Diego.</div>
         </div>
-        <div>
-          <div class="price">$50<small>Day pass</small></div>
-          <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-            <a class="btn" href="#match" data-set-interest="day-pass" data-track="daypass_click">Request a day pass</a>
-            <a class="textlink" href="https://legacyperformanceinstitute.com/coaches" target="_blank" rel="noopener">Browse coaches →</a>
+        <div class="view lp off-r" id="v1">
+          <div class="lp-bar"><div><b>COACH MARCUS</b><small>LEGACY · DEL MAR</small></div><span>Get matched</span></div>
+          <div class="lp-hero"><img src="/assets/media/trainer-800.webp" alt="" loading="lazy" style="object-position:52% 30%"><div><p>Legacy Performance Institute</p><h4>Train with a coach who knows your name.</h4></div></div>
+          <div class="lp-body">
+            <p>Strength coaching for busy people who want to feel capable again, in a facility built to a world-class standard.</p>
+            <div class="lp-pts"><div><b>1</b><span>A consult with your coach, not a sales pitch</span></div><div><b>2</b><span>A plan built around your goal and your schedule</span></div><div><b>3</b><span>Train in Del Mar or San Diego</span></div></div>
+            <button class="pbtn pulse" type="button" id="toForm">Request my consult</button>
+          </div>
+        </div>
+        <div class="view lp off-r" id="v2">
+          <div class="lp-bar"><div><b>COACH MARCUS</b><small>LEGACY · DEL MAR</small></div><span>Get matched</span></div>
+          <form class="fm" id="fm" novalidate>
+            <h4>Tell us about your goals.</h4>
+            <p>Takes 30 seconds. Your coach reaches out today.</p>
+            <div class="demo-note">Demo · sample client · nothing is sent</div>
+            <label for="fName">Full name</label><input id="fName" autocomplete="off">
+            <label for="fPhone">Mobile</label><input id="fPhone" inputmode="tel" autocomplete="off">
+            <label>Main goal</label><div class="chips" data-f="goal"><button type="button">Get stronger</button><button type="button">Lose weight</button><button type="button">Come back from injury</button><button type="button">Move better</button></div>
+            <label>Best time</label><div class="chips" data-f="time"><button type="button">Early AM</button><button type="button">Midday</button><button type="button">Evening</button></div>
+            <label for="fArea">Location</label><select id="fArea"><option>Del Mar</option><option>San Diego</option></select>
+            <button class="pbtn" type="submit">Request my consult</button>
+          </form>
+          <div class="sending" id="sending"><div><i></i>Sending</div></div>
+        </div>
+        <div class="view lp off-r" id="v3">
+          <div class="dn-hero"><img src="/assets/media/sign-800.webp" alt="" loading="lazy" style="object-position:30% 50%"><div class="dn-check">✓</div></div>
+          <div class="dn">
+            <p class="k">Request received</p>
+            <h4 id="dnTitle">You're in, Alex.</h4>
+            <div class="sum" id="dnSum"></div>
+            <ol><li><b>1</b><span>Check your texts<small>Your coach just messaged you</small></span></li><li><b>2</b><span>Pick your consult time<small>Reply to lock it in</small></span></li><li><b>3</b><span>Show up, we handle the rest<small>Water, shoes, that's it</small></span></li></ol>
           </div>
         </div>
       </div>
     </div>
-
-    <div class="formblock" id="match">
-      <div class="rv">
-        <div class="label">Get matched</div>
-        <h3>Tell us what you're training for.</h3>
-        <p>A member of the Legacy team will reach out to match you with the right trainer.</p>
-        <p class="note">Each Legacy trainer sets their own rates. Your trainer will walk you through options.</p>
+    <div class="inbox" id="inbox" aria-live="polite">
+      <div class="ib-h"><span><span class="dot"></span>Your business · Lead inbox</span><span class="tag">Simulated · nothing sent</span></div>
+      <div class="ib-body">
+        <div class="wait" id="wait"><h3>Waiting for a new client.</h3><p>Tap the ad on the phone, or press Play. The request lands here, gets a reply and moves into your pipeline.</p></div>
+        <div class="lead-card" id="leadCard"><div class="lc-av" id="lcAv">AM</div><div><b id="lcName">Alex Morgan</b><small id="lcMeta"></small></div><span class="badge">● Qualified</span></div>
+        <div class="stg" id="stg"><p>Stage · <b id="stgName">New lead</b></p><div class="bars" id="bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <ol class="log" id="log"></ol>
       </div>
-      <div class="formwrap rv" data-form="client" data-interest="personal-training"></div>
+      <div class="ib-f"><div><small>Time to first reply</small><b class="cp" id="speed">—</b></div><div><small>Industry average*</small><b>~37 hrs</b></div><button class="btn" type="button" id="advance" disabled>Advance lead →</button></div>
     </div>
+  </div>
+  <p class="src" style="margin-top:18px">*Average reply time to Instagram inquiries across 45 North American fitness brands, Keepme "Time to Reply" study. Coach, client and names in this demo are samples.</p>
+</section>
+
+<!-- ============ 08 PIPELINE ============ -->
+<style>
+#pipeline{border-top:1px solid var(--line);padding:clamp(80px,9vw,130px) var(--pad)}
+.pl-top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.pl-kpi{display:flex;gap:0;border:1px solid var(--line2)}.pl-kpi div{padding:14px 22px;border-right:1px solid var(--line2);min-width:150px}.pl-kpi div:last-child{border-right:0}
+.pl-kpi small{display:block;font:600 8px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}.pl-kpi b{font:400 38px/1 var(--d);color:var(--white);font-variant-numeric:tabular-nums;display:inline-block;transition:color .4s}
+.pl-kpi b.up{color:var(--copper-l)}
+.board{display:grid;grid-template-columns:repeat(5,minmax(210px,1fr));gap:1px;margin-top:40px;overflow-x:auto;padding-bottom:12px;background:var(--line);border:1px solid var(--line)}
+.col{background:#0d0d0d;min-height:380px;display:flex;flex-direction:column;transition:background .6s}
+.col.hit{background:#141010}
+.col h4{margin:0;padding:14px 14px 12px;font:600 9px/1.5 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--white);display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
+.col h4 .n{display:grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border:1px solid var(--line2);font:500 10px/1 var(--s);letter-spacing:0;color:var(--stone)}
+.col h4 .v{grid-column:1/-1;font-weight:500;letter-spacing:.06em;color:var(--dim);font-size:11px;text-transform:none;display:flex;justify-content:space-between}
+.col h4 .meter{grid-column:1/-1;height:2px;background:var(--line2);position:relative}.col h4 .meter i{position:absolute;left:0;top:0;bottom:0;background:var(--copper-d);transition:width .7s var(--e)}
+.col:last-child h4 .meter i{background:var(--green)}
+.cards{padding:10px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line)}
+.card{border:1px solid var(--line2);background:var(--surface);padding:11px 12px;font-size:13px;position:relative}
+.card:before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:2px;background:var(--st,var(--line2))}
+.card b{display:block;color:var(--white);font-weight:500;font-size:14px}.card b em{font-style:normal;color:var(--dim);font-weight:300;font-size:11px;margin-left:6px}
+.card small{display:flex;justify-content:space-between;margin-top:6px;color:var(--stone)}
+.card.me{border-color:var(--copper);background:#19150c;z-index:2}
+.card.me b em{color:var(--copper-l)}
+.toast{position:absolute;right:10px;top:-12px;font:600 9px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;background:var(--copper);color:#000;padding:6px 8px;animation:toast 1.8s var(--e) forwards}
+@keyframes toast{0%{opacity:0;transform:translateY(6px)}15%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0}}
+.auto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid var(--line2)}
+.auto div{padding:22px 20px 0 0}.auto div+div{padding-left:20px;border-left:1px solid var(--line)}
+.auto b{font:400 22px/1 var(--d);color:var(--white);display:block;margin-bottom:8px}.auto p{margin:0;font-size:15px}
+@media(max-width:900px){.auto{grid-template-columns:1fr 1fr}.auto div,.auto div+div{padding:18px 16px 18px 0;border-left:0;border-bottom:1px solid var(--line)}}
+</style>
+
+<section id="pipeline">
+  <div class="pl-top rv">
+    <div><p class="lbl">08 · The pipeline</p><h2>From first tap <em>to paying client.</em></h2>
+    <p class="lead">Press <b>Advance lead</b> and watch the sample client move: booked, reminded, showed, signed. Other cards are sample clients.</p></div>
+    <div><div class="pl-kpi"><div><small>Monthly value in pipeline</small><b id="kVal">$0</b></div><div><small>New clients</small><b id="kMem">0</b></div></div>
+    <div class="dctl" style="margin-top:10px"><button class="btn solid" type="button" id="advance2">Advance lead →</button></div></div>
+  </div>
+  <div class="board" id="board"></div>
+  <p class="src" style="margin-top:10px">Example values. Names and amounts are samples.</p>
+  <div class="auto">
+    <div class="rv"><b>Instant reply</b><p>A personal text the second someone asks, day or night.</p></div>
+    <div class="rv"><b>Reminders</b><p>Texts 24 hours and 2 hours before the consult, so people show.</p></div>
+    <div class="rv"><b>Review ask</b><p>After the first session, a short request for a Google review.</p></div>
+    <div class="rv"><b>Win-back</b><p>No-shows and maybes get a follow-up in 3 days and 14 days.</p></div>
   </div>
 </section>
 
-<!-- VIP -->
-<section class="sec alt vip" id="vip">
-  <div class="bg"><img src="/assets/img/floor.jpg" alt="" loading="lazy"></div>
-  <div class="wrap">
-    <div class="label rv">04 · VIP Access</div>
-    <div class="clock rv" aria-hidden="true">24/7</div>
-    <h2 class="big rv">24-hour access. <em>Limited spots.</em></h2>
-    <p class="lede rv">Train on your schedule, any hour of the day. VIP spots are limited to keep the floor at the standard. Apply now to secure yours.</p>
-    <div class="limited rv">Spots are limited</div>
-
-    <div class="formblock" id="vip-apply">
-      <div class="rv">
-        <div class="label">Apply for VIP access</div>
-        <h3>Claim your spot.</h3>
-        <p>Apply below and a Legacy Representative will follow up with details.</p>
-      </div>
-      <div class="formwrap rv" data-form="vip" data-interest="vip-access"></div>
+<!-- ============ 09 PATHS ============ -->
+<style>
+#tiers{padding:clamp(100px,12vw,170px) var(--pad)}
+.t-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.tiers{--g:clamp(24px,2.6vw,40px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--g);margin-top:70px;align-items:stretch}
+.tier{padding:0 0 40px;display:flex;flex-direction:column;position:relative}
+.tier .ph{aspect-ratio:4/5;margin:0 0 30px;overflow:hidden;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--e)}
+.tier.in .ph{clip-path:inset(0)}@media(min-width:981px){.tier:nth-child(2) .ph{transition-delay:.1s}.tier:nth-child(3) .ph{transition-delay:.2s}.tier:nth-child(4) .ph{transition-delay:.3s}}
+.tier .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--e)}
+.tier:hover .ph img{transform:scale(1.04)}
+.tier .tag{font:400 9px/1.3 var(--m);letter-spacing:.24em;text-transform:uppercase;color:#7C746A}
+.tier h3{font-size:clamp(36px,2.9vw,50px);margin-top:14px}
+.tier .for{margin:10px 0 26px;color:#5E5850;font-size:16px;min-height:78px}
+.price{font:400 clamp(70px,6vw,112px)/.8 var(--d);color:var(--ink);letter-spacing:-.02em;display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.price small{font:400 9px/1.4 var(--m);letter-spacing:.2em;text-transform:uppercase;color:#7C746A;padding-bottom:10px;max-width:16ch}
+.tier ul{list-style:none;padding:0;margin:30px 0 34px;flex:1}
+.tier li{padding:12px 0 12px 22px;border-top:1px solid #E2DACE;color:var(--ink);font-weight:400;font-size:16px;position:relative}
+.tier li:before{content:"";position:absolute;left:0;top:22px;width:10px;height:1px;background:var(--copper)}
+.tier.star{background:var(--ink);color:var(--stone);padding:0 calc(var(--g)/2) 40px;margin:-40px calc(var(--g)/-2) 0}
+.tier.star .ph{margin:0 calc(var(--g)/-2) 30px}
+.tier.star h3,.tier.star .price{color:var(--white)}.tier.star .tag{color:var(--copper-l)}.tier.star .for,.tier.star .price small{color:var(--stone)}
+.tier.star li{color:var(--white);border-color:#2B2722}
+.tier.star .btn.solid{background:var(--white);color:var(--ink);border-color:var(--white)}.tier.star .btn.solid:hover{background:var(--copper);border-color:var(--copper);color:var(--ink)}
+.tier .btn{padding:0 14px;letter-spacing:.2em}
+.facility{margin-top:70px;padding:30px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 40px;align-items:center}
+.facility img{width:120px;aspect-ratio:1;object-fit:cover}
+.facility p{margin:0;color:var(--ink);font-weight:400;max-width:62ch;font-size:19px}.facility p small{display:block;color:#5E5850;font-weight:300;font-size:15px;margin-top:6px}
+.cd{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font:400 15px/1 var(--m);color:var(--ink);font-variant-numeric:tabular-nums}.cd small{display:block;font-size:7px;letter-spacing:.26em;color:#7C746A;margin-top:5px}
+.apparel-closed .facility{display:none}
+.terms{margin-top:36px;max-width:80ch;font-size:14px;color:#5E5850}
+@media(max-width:1240px) and (min-width:981px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:60px}.tier.star{margin:0 calc(var(--g)/-2)}.tier .for{min-height:52px}}
+@media(max-width:980px){.t-head{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.tier,.tier.star{padding:34px 0 40px;margin:0;border-bottom:1px solid var(--rule)}.tier.star{margin:0 calc(var(--pad)*-1);padding-left:var(--pad);padding-right:var(--pad)}.tier.star .ph{margin:0 calc(var(--pad)*-1) 30px}.tier .ph{aspect-ratio:3/2}.tier .for{min-height:0}.facility{grid-template-columns:72px minmax(0,1fr)}.facility img{width:72px}.facility .btn{grid-column:1/-1}}
+.rm .tier .ph,.lite .tier .ph{clip-path:none}
+</style>
+<section class="ed" id="tiers">
+  <div class="t-head rv"><div><p class="lbl">09 · Choose your path</p><h2>Four ways <em>in.</em></h2></div>
+  <p class="lead" style="margin:0">Bring your business, find your trainer, try a day or claim a VIP spot. Pick yours and we'll take it from there.</p></div>
+  <div class="tiers" id="tierGrid">
+    <div class="tier star">
+      <div class="ph"><img src="/assets/media/trainer-800.webp" srcset="/assets/media/trainer-800.webp 800w, /assets/media/trainer-1280.webp 1280w" sizes="(max-width:980px) 100vw, 30vw" alt="A Legacy trainer" width="1280" height="720" decoding="async" loading="lazy" style="object-position:52% 35%"></div>
+      <span class="tag">For independent trainers</span><h3>Train at Legacy</h3><p class="for">Run your own business under a world-class roof.</p>
+      <div class="price">Tour<small>rates shared on your tour</small></div>
+      <ul><li>Set your own rates and hours</li><li>Your clients, your brand, your business</li><li>Weekly Business Class at both facilities</li><li>Mentorship from people who built it</li><li>A community of independent professionals</li><li>Del Mar and San Diego</li></ul>
+      <a class="btn solid" href="#start" data-path="trainer" data-track="tier_trainer">Book a private tour</a>
+    </div>
+    <div class="tier">
+      <div class="ph"><img src="/assets/media/coaching-800.webp" srcset="/assets/media/coaching-800.webp 800w, /assets/media/coaching-1280.webp 1280w" sizes="(max-width:980px) 100vw, 30vw" alt="Coaching at Legacy" width="1280" height="720" decoding="async" loading="lazy" style="object-position:62% 50%"></div>
+      <span class="tag">Find your trainer</span><h3>Get Matched</h3><p class="for">Tell us your goal. We match you with the right Legacy trainer.</p>
+      <div class="price">Match<small>each trainer sets their own rates</small></div>
+      <ul><li>Strength, weight loss, mobility, performance and more</li><li>Matched to your goal, schedule and location</li><li>Train in Del Mar or San Diego</li></ul>
+      <a class="btn" href="#start" data-path="client" data-track="tier_client">Get matched</a>
+    </div>
+    <div class="tier">
+      <div class="ph"><img src="/assets/media/dumbbells-800.webp" srcset="/assets/media/dumbbells-800.webp 800w, /assets/media/dumbbells-1280.webp 1280w" sizes="(max-width:980px) 100vw, 30vw" alt="The Legacy gym floor" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 50%"></div>
+      <span class="tag">Try it first</span><h3>Day Pass</h3><p class="for">Train at Legacy for a day and see the standard for yourself.</p>
+      <div class="price">$50<small>one day</small></div>
+      <ul><li>A full day on the floor</li><li>Request it below and the team gets you set up</li><li>The easiest way to feel the difference</li></ul>
+      <a class="btn" href="#start" data-path="daypass" data-track="tier_daypass">Request a day pass</a>
+    </div>
+    <div class="tier">
+      <div class="ph"><img src="/assets/media/flag-800.webp" srcset="/assets/media/flag-800.webp 800w, /assets/media/flag-1280.webp 1280w" sizes="(max-width:980px) 100vw, 30vw" alt="The Legacy floor after hours" width="1280" height="720" decoding="async" loading="lazy" style="object-position:40% 50%"></div>
+      <span class="tag">Limited spots</span><h3>VIP Access</h3><p class="for">Train on your schedule, any hour of the day.</p>
+      <div class="price">24/7<small>spots are limited</small></div>
+      <ul><li>24-hour access</li><li>Limited to keep the floor at the standard</li><li>Apply to claim your spot</li></ul>
+      <a class="btn" href="#start" data-path="vip" data-track="tier_vip">Apply for VIP</a>
     </div>
   </div>
-</section>
-
-<!-- TRANSFORMATION -->
-<section class="sec">
-  <div class="wrap">
-    <div class="label rv">05 · The Transformation</div>
-    <h2 class="big rv">Same family. <em>A new standard.</em></h2>
-    <div class="newlist rv"><span>New floors.</span><span>New walls.</span><span>New wraps.</span><span>New paint.</span></div>
-    <div class="tgrid">
-      <figure class="a rv"><img src="/assets/img/poster-legacy-sign.jpg" alt="The Legacy Performance Institute wall sign" loading="lazy"><figcaption>Legacy Performance Institute</figcaption></figure>
-      <figure class="rv"><img src="/assets/img/before-floor.jpg" alt="The facility floor during the rebuild" loading="lazy"><figcaption>The rebuild</figcaption></figure>
-      <figure class="rv"><img src="/assets/img/wrap-install.jpg" alt="Installing the new Legacy wall wraps" loading="lazy"><figcaption>New walls, new wraps</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- COMMUNITY -->
-<section class="band">
-  <img src="/assets/img/community.jpg" alt="The Legacy community of trainers" loading="lazy">
-  <div class="wrap">
-    <div class="label rv">06 · The Community</div>
-    <h2 class="big rv" style="margin-bottom:0">The people you train beside <em>raise the standard.</em></h2>
-    <div class="facts rv">
-      <div class="fact"><div class="k">Del Mar &amp; San Diego</div><div class="v">Two locations</div></div>
-      <div class="fact"><div class="k">Every week</div><div class="v">Business Class at both facilities</div></div>
-      <div class="fact"><div class="k">24/7</div><div class="v">VIP access</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- APPAREL (hidden automatically after the pre-order deadline) -->
-<section class="sec alt apparel-sec" style="padding:clamp(48px,6vw,80px) 0">
-  <div class="wrap apparel">
+  <div class="facility rv">
     <img src="/assets/img/founding-hoodie.jpg" alt="The Founding Hoodie" loading="lazy">
-    <div>
-      <div class="label">The Founding Collection</div>
-      <h3>Wear it from day one.</h3>
-      <p>Limited edition. Made once, never again. Pre-orders close Friday, December 18 at 5 PM.</p>
-      <div class="cd" data-countdown><span><b data-d>00</b><small>Days</small></span><span><b data-h>00</b><small>Hrs</small></span><span><b data-m>00</b><small>Min</small></span><span><b data-s>00</b><small>Sec</small></span></div>
+    <p>The Founding Collection is live.<small>Limited edition, made once. Pre-orders close Friday, December 18 at 5 PM.</small><span class="cd" data-countdown><span><b data-d>00</b><small>Days</small></span><span><b data-h>00</b><small>Hrs</small></span><span><b data-m>00</b><small>Min</small></span><span><b data-s>00</b><small>Sec</small></span></span></p>
+    <a class="btn" href="/apparel" data-track="apparel_click">Pre-order</a>
+  </div>
+  <p class="terms">Legacy trainers are independent and set their own rates. Trainer rates and availability are shared on your private tour. VIP spots are limited and allocated as they open.</p>
+</section>
+
+<!-- ============ 10 INSIDE LEGACY ============ -->
+<style>
+.addons{padding:clamp(100px,12vw,170px) var(--pad);border-top:1px solid var(--line)}
+.ao-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.ao-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(56px,6vw,90px) clamp(40px,5vw,90px);margin-top:clamp(60px,7vw,100px)}
+.ao-grp h3{display:flex;align-items:baseline;gap:16px;font-size:clamp(34px,3vw,46px);margin-bottom:22px}
+.ao-grp h3 i{font:400 clamp(44px,4vw,64px)/.8 var(--d);font-style:italic;color:transparent;-webkit-text-stroke:1px var(--copper)}
+.ao-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;padding:20px 0;border-top:1px solid var(--line2)}
+.ao-row:last-child{border-bottom:1px solid var(--line2)}
+.ao-row b{font:400 clamp(26px,2.1vw,32px)/1 var(--d);color:var(--white)}
+.ao-row p{grid-column:1;margin:0;font-size:15px;line-height:1.5}
+.ao-row .pr{grid-column:2;grid-row:1/3;text-align:right;font:400 clamp(28px,2.4vw,38px)/.9 var(--d);font-style:italic;color:var(--copper-l);white-space:nowrap}
+.ao-row .pr small{display:block;font:400 8px/1.5 var(--m);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-top:8px}
+.ao-sys{margin-top:clamp(60px,7vw,100px);border:1px solid var(--copper-d);padding:clamp(26px,3.4vw,52px);background:linear-gradient(180deg,#14110b,var(--black))}
+.ao-sys-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end;padding-bottom:26px;border-bottom:1px solid var(--line2)}
+.ao-sys-top .k{font:400 9px/1 var(--m);letter-spacing:.28em;text-transform:uppercase;color:var(--copper-l);margin:0 0 14px}
+.ao-sys-top h3{font-size:clamp(42px,4.2vw,72px)}
+.ao-sys-top p{margin:14px 0 0;max-width:60ch}
+.ao-sys .pr{text-align:right;font:400 clamp(48px,4.6vw,80px)/.85 var(--d);font-style:italic;color:var(--copper-l);white-space:nowrap}
+.ao-sys .pr small{display:block;font:400 9px/1.5 var(--m);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-top:10px}
+.ao-inc{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.ao-inc li{padding:12px 0 12px 22px;border-bottom:1px solid var(--line);color:var(--white);font-weight:400;font-size:15px;position:relative}
+.ao-inc li:before{content:"";position:absolute;left:0;top:22px;width:10px;height:1px;background:var(--copper)}
+.ao-sys .fine{margin:22px 0 0;font-size:14px;color:var(--stone)}.ao-sys .fine b{color:var(--white);font-weight:400}
+.ao-foot{margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.ao-foot p{margin:0;max-width:62ch}
+@media(max-width:980px){.ao-head{grid-template-columns:1fr}.ao-grid{grid-template-columns:1fr}.ao-inc{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.ao-sys-top{grid-template-columns:1fr}.ao-sys .pr{text-align:left}.ao-inc{grid-template-columns:1fr}.ao-row{grid-template-columns:1fr}.ao-row .pr{grid-column:1;grid-row:auto;text-align:left;margin-top:8px}}
+</style>
+<section class="addons" id="addons">
+  <div class="ao-head rv"><div><p class="lbl">10 · Inside Legacy</p><h2>Built to grow <em>your business.</em></h2></div>
+  <p class="lead" style="margin:0">What comes with training at Legacy, plus marketing support from Daily Grind Media, Legacy's in-house marketing team.</p></div>
+  <div class="ao-grid">
+    <div class="ao-grp rv"><h3><i>01</i>For trainers</h3>
+      <div class="ao-row"><b>Business Class</b><span class="pr">Weekly<small>both facilities</small></span><p>The business side of training: getting clients, keeping them and growing your income.</p></div>
+      <div class="ao-row"><b>Mentorship</b><span class="pr">Built in<small>from day one</small></span><p>Learn from owners and trainers who built full businesses from the floor up.</p></div>
+      <div class="ao-row"><b>Your business, your rates</b><span class="pr">Yours<small>clients · brand · hours</small></span><p>Independent means independent. You set the price and keep the relationship.</p></div>
+      <div class="ao-row"><b>Coach page</b><span class="pr">Get found<small>legacy site</small></span><p>A place on legacyperformanceinstitute.com where clients can find you.</p></div>
     </div>
-    <a class="btn" href="/apparel" data-track="apparel_click">Pre-order <span class="arr">→</span></a>
+    <div class="ao-grp rv"><h3><i>02</i>For members</h3>
+      <div class="ao-row"><b>VIP access</b><span class="pr">24/7<small>limited spots</small></span><p>Train on your schedule, any hour of the day.</p></div>
+      <div class="ao-row"><b>Day pass</b><span class="pr">$50<small>one day</small></span><p>See the standard for yourself before you commit.</p></div>
+      <div class="ao-row"><b>Two locations</b><span class="pr">2<small>Del Mar · San Diego</small></span><p>The same standard at both facilities.</p></div>
+    </div>
+    <div class="ao-grp rv" style="grid-column:1/-1"><h3><i>03</i>Marketing support · Daily Grind Media</h3>
+      <div class="ao-row"><b>Coach headshots</b><span class="pr">Legacy rate<small>ask on your tour</small></span><p>Consistent, retouched headshots for your coach page, Google profile and socials.</p></div>
+      <div class="ao-row"><b>Content day</b><span class="pr">Legacy rate<small>ask on your tour</small></span><p>Photos and Reels of you, your clients and your sessions, edited and ready to post.</p></div>
+      <div class="ao-row"><b>Trainer website</b><span class="pr">Legacy rate<small>ask on your tour</small></span><p>A custom site built to rank locally and book consultations.</p></div>
+      <div class="ao-row"><b>Client testimonial videos</b><span class="pr">Legacy rate<small>ask on your tour</small></span><p>Real client stories filmed in one session. Proof people can watch, not just read.</p></div>
+    </div>
+  </div>
+  <div class="ao-sys rv">
+    <div class="ao-sys-top">
+      <div><p class="k">For Legacy trainers · through Daily Grind Media</p><h3>Client Acquisition System</h3><p>Your leads, messages, follow-ups and appointments in one place instead of scattered across apps, so nothing falls through the cracks. The journey and pipeline above, built for your business.</p></div>
+      <div class="pr">Legacy rate<small>ask on your tour</small></div>
+    </div>
+    <ul class="ao-inc"><li>Landing page</li><li>CRM setup</li><li>Opportunity pipeline</li><li>Calendar booking</li><li>Email automation</li><li>SMS automation</li><li>Lead tracking</li><li>Reporting dashboard</li><li>Campaign setup and monthly optimization</li></ul>
+    <p class="fine">Ad spend is separate. <b>Ask about it on your tour.</b></p>
+  </div>
+  <div class="ao-foot rv"><p>Not sure where to start? We'll walk you through it on your tour.</p><a class="btn" href="#start" data-path="trainer" data-track="addons_tour">Book a private tour</a></div>
+</section>
+
+<!-- ============ 11 WHY LEGACY: manifesto ============ -->
+<style>
+.dgm{position:relative;padding:clamp(110px,13vw,200px) var(--pad) clamp(90px,10vw,150px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(14px,1.8vw,28px)}
+.dgm .lbl{grid-column:1/-1}
+.dgm h2{grid-column:1/9;grid-row:2;position:relative;z-index:2;font-size:clamp(60px,9.4vw,170px);line-height:.84;align-self:start}
+.dgm h2 span{color:var(--copper-l);font-style:italic}
+.dgm .m1{grid-column:7/13;grid-row:2/4;margin:clamp(120px,12vw,220px) 0 0;aspect-ratio:2/3;overflow:hidden;position:relative}
+.dgm .m1 img{width:100%;height:115%;object-fit:cover;object-position:40% 20%;transform:translate3d(0,var(--my,0px),0)}
+.dgm .m2{grid-column:4/7;grid-row:3;margin:clamp(-60px,-4vw,-30px) 0 0;aspect-ratio:2/3;overflow:hidden;position:relative;z-index:1;align-self:start;border:8px solid var(--black);transform:translate3d(0,var(--my2,0px),0)}
+.dgm .m2 img{width:100%;height:100%;object-fit:cover;object-position:45% 50%}
+.tenets{grid-column:1/-1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(14px,1.8vw,28px);margin-top:clamp(70px,8vw,130px)}
+.tenet{border-top:1px solid var(--line2);padding-top:20px}
+.tenet:nth-child(1){grid-column:1/4}.tenet:nth-child(2){grid-column:4/7;margin-top:80px}.tenet:nth-child(3){grid-column:7/10}.tenet:nth-child(4){grid-column:10/13;margin-top:80px}
+.tenet i{display:block;font:400 64px/.8 var(--d);font-style:italic;color:transparent;-webkit-text-stroke:1px var(--copper);margin-bottom:18px}
+.tenet p{margin:12px 0 0;font-size:15px}
+.dgm-cap{grid-column:7/13;margin-top:14px}
+@media(max-width:900px){.dgm h2{grid-column:1/-1}.dgm .m1{grid-column:3/-1;grid-row:3;margin-top:30px}.dgm .m2{grid-column:1/6;grid-row:3;margin-top:45%}.tenet:nth-child(n){grid-column:1/-1;margin-top:28px}.dgm-cap{grid-column:1/-1}}
+</style>
+<section class="dgm" id="dgm">
+  <p class="lbl">11 · Why Legacy</p>
+  <h2 class="rv">Built by trainers who built it <span>the hard way.</span></h2>
+  <figure class="m1" id="dgmM1" style="margin-bottom:0"><img src="/assets/media/event-800.webp" srcset="/assets/media/event-800.webp 800w, /assets/media/event-1280.webp 1280w" sizes="(max-width:900px) 80vw, 46vw" alt="The Legacy community" width="1280" height="720" decoding="async" loading="lazy"></figure>
+  <figure class="m2" id="dgmM2" aria-hidden="true"><img src="/assets/media/install-800.webp" alt="" width="1280" height="720" decoding="async" loading="lazy"></figure>
+  <p class="cap dgm-cap" style="color:var(--dim)">From the Legacy launch film</p>
+  <div class="tenets">
+    <div class="tenet rv"><i>01</i><h3>Built by trainers</h3><p>The people behind Legacy built full training businesses from the floor up. We know what it takes.</p></div>
+    <div class="tenet rv"><i>02</i><h3>World-class standards</h3><p>From the facility to the coaching, everything is held to a higher bar.</p></div>
+    <div class="tenet rv"><i>03</i><h3>Your business stays yours</h3><p>Your clients, your brand, your rates. Legacy is where you grow it.</p></div>
+    <div class="tenet rv"><i>04</i><h3>Community over competition</h3><p>The people you train beside raise the standard for everyone in the room.</p></div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="sec">
-  <div class="wrap faqgrid">
-    <div>
-      <div class="label rv">07 · Questions</div>
-      <h2 class="big rv">Good to <em>know.</em></h2>
-    </div>
-    <div>
-      <div class="faqgroup rv">
-        <h4>Trainers</h4>
-        <details><summary>How does it work for trainers?</summary><p>Trainers at Legacy are independent. You run your own business, set your own rates and hours, and keep your clients. Legacy provides the facility, the community, weekly Business Class and mentorship.</p></details>
-        <details><summary>What does it cost to train at Legacy?</summary><p>Rates and availability depend on location and space. We'll walk you through everything on a private tour.</p></details>
-        <details><summary>Where do I start?</summary><p>Book a private tour. Whether you're just building your book or already full, we'll talk through where you are and where you want to go.</p></details>
-      </div>
-      <div class="faqgroup rv">
-        <h4>Clients</h4>
-        <details><summary>How much does personal training cost?</summary><p>Each Legacy trainer runs their own business and sets their own rates. Once you're matched, your trainer will walk you through the options.</p></details>
-        <details><summary>Can I try it before committing?</summary><p>Yes. Day passes are $50. Request one above and the team will get you set up.</p></details>
-        <details><summary>Where are you located?</summary><p>Del Mar: 12264 El Camino Real, Suite 60, San Diego, CA 92130. San Diego: 4030B Sports Arena Blvd, San Diego, CA 92110.</p></details>
-      </div>
-      <div class="faqgroup rv">
-        <h4>VIP</h4>
-        <details><summary>What is VIP access?</summary><p>VIP members get 24-hour access to train on their own schedule. Spots are limited. Apply above and a Legacy Representative will follow up with details.</p></details>
-        <details><summary>Is Legacy a new gym?</summary><p>Legacy Performance Institute is the next chapter for our Del Mar and San Diego facilities: the same community, rebuilt to a world-class standard.</p></details>
-      </div>
-    </div>
+<!-- ============ 12 START: choose your path, the opening frame opens back up ============ -->
+<style>
+.close{position:relative;isolation:isolate;overflow:hidden;padding:clamp(110px,12vw,170px) var(--pad)}
+.c-media{position:absolute;inset:0;z-index:-2;clip-path:inset(var(--ct,12%) var(--cr,26%) var(--ct,12%) var(--cr,26%))}
+.c-media img,.c-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 40%}
+.c-media:after{content:"";position:absolute;inset:0;background:rgba(13,13,14,.84) var(--grain)}
+.close .wrap{width:100%;max-width:1280px}
+.close h2{font-size:clamp(56px,8.4vw,148px)}
+.yes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin:56px 0 56px;border-top:1px solid var(--line2)}
+.yes li{padding:26px 26px 0 0;position:relative}.yes li+li{padding-left:26px;border-left:1px solid var(--line)}.yes p{margin:10px 0 0;font-size:16px}
+.yes li:before{content:"";position:absolute;top:-1px;left:0;height:1px;width:0;background:var(--copper);transition:width 1.2s var(--e)}
+.yes.in li:before{width:100%}.yes.in li:nth-child(2):before{transition-delay:.25s}.yes.in li:nth-child(3):before{transition-delay:.5s}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line2);width:max-content;max-width:100%}
+.tabs button{all:unset;cursor:pointer;padding:16px 22px;font:400 9px/1 var(--m);letter-spacing:.24em;text-transform:uppercase;color:var(--stone);border-right:1px solid var(--line2);transition:color .25s,background .25s}
+.tabs button:last-child{border-right:0}
+.tabs button:hover{color:var(--white)}
+.tabs button[aria-selected="true"]{background:var(--white);color:var(--ink)}
+.panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,80px);margin-top:36px;align-items:start}
+.panel .copy h3{font-size:clamp(36px,3.6vw,56px)}
+.panel .copy p{margin:16px 0 0;font-size:16px;max-width:42ch}
+.panel .copy .note{font-size:13px;color:var(--dim)}
+.formwrap{background:rgba(7,7,8,.7);border:1px solid var(--line2);min-height:560px;position:relative}
+.formwrap iframe{width:100%;border:0;min-height:680px;display:block}
+.formwrap .pending{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;color:var(--stone);font-size:14px}
+.formwrap .pending b{display:block;font:400 9px/1 var(--m);letter-spacing:.26em;text-transform:uppercase;color:var(--copper);margin-bottom:10px}
+.brandline{margin-top:clamp(80px,9vw,140px);font:400 clamp(52px,8vw,140px)/.88 var(--d);color:var(--white)}
+.brandline span{color:var(--copper-l);font-style:italic}
+@media(max-width:860px){.yes{grid-template-columns:1fr}.yes li,.yes li+li{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}.panel{grid-template-columns:1fr}.tabs{width:100%}.tabs button{flex:1 1 50%;text-align:center;border-bottom:1px solid var(--line2)}}
+.rm .c-media,.lite .c-media{clip-path:none}
+footer{padding:48px var(--pad) 56px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;font-size:14px}
+footer img{width:170px;height:auto}footer p{margin:0 0 10px}footer a{color:var(--stone)}footer a:hover{color:var(--copper-l)}
+footer h5{margin:0 0 12px;font:400 9px/1 var(--m);letter-spacing:.26em;text-transform:uppercase;color:var(--copper)}
+footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;font-size:12px;color:var(--dim)}
+@media(max-width:800px){footer{grid-template-columns:1fr}}
+/* film modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(7,7,8,.95);display:none;align-items:center;justify-content:center;padding:4vw}
+.modal.open{display:flex}
+.modal video{width:min(1280px,100%);max-height:86vh;background:#000}
+.modal .x{position:absolute;top:18px;right:22px;background:none;border:1px solid var(--line2);color:var(--white);width:46px;height:46px;font-size:22px;cursor:pointer}
+.modal .x:hover{border-color:var(--copper);color:var(--copper)}
+</style>
+<section class="close" id="start">
+  <div class="c-media" id="cMedia" aria-hidden="true">
+    <img src="/assets/media/community-1280.webp" srcset="/assets/media/community-800.webp 800w, /assets/media/community-1280.webp 1280w" sizes="100vw" alt="" loading="lazy" width="1280" height="720">
   </div>
-</section>
-
-<!-- FINAL -->
-<section class="sec alt final">
   <div class="wrap">
-    <img class="mark rv" src="/assets/img/lp-monogram.svg" alt="">
-    <h2 class="rv">What will your <em>legacy</em> be?</h2>
-    <div class="ctas rv">
-      <a class="btn" href="#tour" data-track="final_trainer">I'm a trainer</a>
-      <a class="btn ghost" href="#match" data-track="final_client">I want a trainer</a>
-      <a class="btn ghost" href="#vip-apply" data-track="final_vip">VIP access</a>
+    <p class="lbl rv">12 · Start here</p>
+    <h2 class="rv">Choose your <em>path.</em></h2>
+    <ol class="yes" id="yes">
+      <li class="rv"><h3>1 · Pick your path</h3><p>Trainer, client, day pass or VIP. Tell us a little about you.</p></li>
+      <li class="rv"><h3>2 · We reach out</h3><p>A Legacy Representative texts or calls you, usually the same day.</p></li>
+      <li class="rv"><h3>3 · Walk in</h3><p>Tour the floor, meet your trainer or start training. Del Mar or San Diego.</p></li>
+    </ol>
+    <div class="tabs rv" role="tablist" aria-label="Choose your path">
+      <button role="tab" aria-selected="true" data-tab="trainer" id="tab-trainer">I'm a trainer</button>
+      <button role="tab" aria-selected="false" data-tab="client" id="tab-client">Find a trainer</button>
+      <button role="tab" aria-selected="false" data-tab="daypass" id="tab-daypass">Day pass</button>
+      <button role="tab" aria-selected="false" data-tab="vip" id="tab-vip">VIP access</button>
     </div>
+    <div class="panel rv" role="tabpanel">
+      <div class="copy">
+        <div data-copy="trainer"><h3>Book a private tour.</h3><p>Walk the floor, meet the team and find out how trainers build their businesses at Legacy. Rates and availability are shared on your tour.</p></div>
+        <div data-copy="client" hidden><h3>Get matched with your trainer.</h3><p>Tell us what you're training for. A member of the Legacy team will match you with the right coach.</p><p class="note">Each Legacy trainer sets their own rates.</p></div>
+        <div data-copy="daypass" hidden><h3>Train at Legacy for a day.</h3><p>Day passes are $50. Request one and the team will get you set up.</p></div>
+        <div data-copy="vip" hidden><h3>Claim your VIP spot.</h3><p>24-hour access, limited spots. Apply and a Legacy Representative will follow up with details.</p></div>
+      </div>
+      <div class="formwrap" id="formwrap"></div>
+    </div>
+    <p class="brandline rv">What will your<br><span>legacy</span> be?</p>
   </div>
 </section>
-
-<footer class="site">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <img src="/assets/img/lp-lockup.svg" alt="Legacy Performance Institute">
-        <p>World-class trainers. World-class facility. World-class standards.</p>
-      </div>
-      <div>
-        <h5>Del Mar</h5>
-        <p>12264 El Camino Real, Suite 60<br>San Diego, CA 92130<br><a href="tel:+18585045852">(858) 504-5852</a><br>Daily 5 AM – 10 PM · 24/7 VIP access</p>
-      </div>
-      <div>
-        <h5>San Diego</h5>
-        <p>4030B Sports Arena Blvd<br>San Diego, CA 92110<br><a href="tel:+16196433985">(619) 643-3985</a><br>Mon–Fri 6 AM – 9 PM · Sat–Sun 8 AM – 6 PM · 24/7 VIP access</p>
-      </div>
-    </div>
-    <div class="legal">
-      <span>© 2026 Legacy Performance Institute. Operated by CGSS.</span>
-      <span><a href="https://legacyperformanceinstitute.com/privacy">Privacy</a> &nbsp;·&nbsp; <a href="https://legacyperformanceinstitute.com/terms">Terms</a> &nbsp;·&nbsp; <a href="https://legacyperformanceinstitute.com/sms-terms">SMS Terms</a> &nbsp;·&nbsp; <a href="mailto:info@legacyperformanceinstitute.com">info@legacyperformanceinstitute.com</a></span>
-    </div>
+<footer>
+  <img src="/assets/img/lp-lockup.svg" alt="Legacy Performance Institute" width="170" height="52" loading="lazy">
+  <div><h5>Del Mar</h5><p>12264 El Camino Real, Suite 60<br>San Diego, CA 92130<br><a href="tel:+18585045852">(858) 504-5852</a><br>Daily 5 AM – 10 PM · 24/7 VIP access</p></div>
+  <div><h5>San Diego</h5><p>4030B Sports Arena Blvd<br>San Diego, CA 92110<br><a href="tel:+16196433985">(619) 643-3985</a><br>Mon–Fri 6 AM – 9 PM · Sat–Sun 8 AM – 6 PM · 24/7 VIP access</p></div>
+  <div class="legal">
+    <p>© 2026 Legacy Performance Institute. Operated by CGSS. · <a href="https://legacyperformanceinstitute.com/privacy">Privacy</a> · <a href="https://legacyperformanceinstitute.com/terms">Terms</a> · <a href="https://legacyperformanceinstitute.com/sms-terms">SMS Terms</a> · <a href="mailto:info@legacyperformanceinstitute.com">info@legacyperformanceinstitute.com</a></p>
+    <p>Sources: <a href="https://www.mindbodyonline.com/company/press/fitness-wellness-industry-overwhelmingly-optimistic-about-performance-mindbodys-2025-state">Mindbody 2025 State of the Industry</a> · <a href="https://wyzowl.com/video-marketing-statistics-2020">Wyzowl State of Video Marketing 2026</a> · <a href="https://www.keepme.ai/case-studies/research-the-state-us-fitness-operator-lead-conversion">Keepme, US fitness lead conversion</a> · <a href="https://www.keepme.ai/case-studies/north-america-fitness-industry-study">Keepme "Time to Reply" North America study</a>. Photography and video from the Legacy launch film. Marketing services provided by Daily Grind Media.</p>
   </div>
 </footer>
 
-<div class="mbar" id="mbar">
-  <a class="btn" href="#tour" data-track="mbar_trainer">Trainers</a>
-  <a class="btn ghost" href="#match" data-track="mbar_client">Find a trainer</a>
-  <a class="btn ghost" href="#vip-apply" data-track="mbar_vip">VIP</a>
-</div>
-
-<div class="modal" id="film" role="dialog" aria-modal="true" aria-label="Legacy film">
+<div class="modal" id="film" role="dialog" aria-modal="true" aria-label="The Legacy film">
   <button class="x" aria-label="Close">×</button>
-  <video controls playsinline preload="none" poster="/assets/img/poster-legacy-sign.jpg">
-    <source src="/assets/video/legacy-film.mp4" type="video/mp4">
-  </video>
+  <video controls playsinline preload="none" poster="/assets/media/sign-1280.webp"><source src="/assets/video/legacy-film.mp4" type="video/mp4"></video>
 </div>
 
 <script>
-(function(){
-  var C = window.LPI;
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const H=document.documentElement, MODE=H.className, FULL=MODE==='full', RM=MODE==='rm';
+const wait=ms=>new Promise(r=>setTimeout(r,RM?0:ms));
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), seg=(p,a,b)=>clamp((p-a)/(b-a)), lerp=(a,b,t)=>a+(b-a)*t;
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, out=t=>1-Math.pow(1-t,3);
+const isM=()=>innerWidth<=760;
 
-  /* ---- attribution: keep first-touch UTMs for the visit, pass them into every form ---- */
-  var KEYS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
-  var params = new URLSearchParams(location.search), stored = {};
-  try { stored = JSON.parse(sessionStorage.getItem('lpi_utm') || '{}'); } catch(e){}
-  KEYS.forEach(function(k){ if (params.get(k) && !stored[k]) stored[k] = params.get(k); });
-  try { sessionStorage.setItem('lpi_utm', JSON.stringify(stored)); } catch(e){}
+/* ---------- media: poster first, sources attached on demand, never more than the visible videos playing ---------- */
+const pickSrc=v=>(v.dataset.srcM&&isM()&&innerHeight>innerWidth)?v.dataset.srcM:v.dataset.src;
+const arm=v=>{if(!v.src&&v.dataset.src){v.src=pickSrc(v);v.preload='auto'}};
+const play=v=>{if(RM)return;arm(v);const p=v.play();if(p)p.then(()=>v.classList.add('on')).catch(()=>{})};
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(v.dataset.hold==='1')return;if(e.isIntersecting)play(v);else if(!v.paused)v.pause()}),{rootMargin:'120px 0px'});
+$$('video[data-src]').forEach(v=>vio.observe(v));
+/* hero: poster paints first; footage attaches once the page has loaded and the main thread is idle */
+const hv=$('#heroVid');
+const startHero=()=>{if(RM||(navigator.connection&&navigator.connection.saveData))return;hv.src=(isM()&&innerHeight>innerWidth)?'/assets/media/hero-720.mp4':'/assets/video/hero-loop.mp4';hv.preload='auto';
+  hv.addEventListener('playing',()=>hv.classList.add('on'),{once:true});hv.play().catch(()=>{});
+  new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?hv.play().catch(()=>{}):hv.pause())).observe($('#top'))};
+const idle=window.requestIdleCallback||(f=>setTimeout(f,600));
+if(document.readyState==='complete')idle(startHero,{timeout:1800});else addEventListener('load',()=>idle(startHero,{timeout:1800}));
 
-  function formSrc(id, interest){
-    var q = new URLSearchParams(stored);
-    q.set('lead_source', C.leadSource);
-    q.set('interest', interest);
-    q.set('landing_page', location.origin + location.pathname);
-    return 'https://api.leadconnectorhq.com/widget/form/' + id + '?' + q.toString();
-  }
+/* ---------- ticker ---------- */
+const tk=['World-class trainers','World-class facility','World-class standards','Weekly Business Class','Mentorship','24-hour VIP access','Del Mar','San Diego'];
+const tkHtml=tk.map(t=>`<span>${t}</span><b>·</b>`).join('');$('#tick').innerHTML=tkHtml+tkHtml;
 
-  var anyForm = false;
-  document.querySelectorAll('[data-form]').forEach(function(box){
-    var id = C.forms[box.dataset.form];
-    if (!id) {
-      box.innerHTML = '<div class="pending"><div><b>Form connecting</b>The ' + box.dataset.form + ' form appears here once its GHL form ID is added.</div></div>';
-      return;
-    }
-    anyForm = true;
-    var f = document.createElement('iframe');
-    f.src = formSrc(id, box.dataset.interest);
-    f.id = 'inline-' + id;
-    f.title = 'Legacy ' + box.dataset.form + ' form';
-    f.setAttribute('data-layout', "{'id':'INLINE'}");
-    f.setAttribute('data-trigger-type', 'alwaysShow');
-    f.setAttribute('data-activation-type', 'alwaysActivated');
-    f.setAttribute('data-deactivation-type', 'neverDeactivate');
-    f.setAttribute('data-form-name', 'Legacy Launch ' + box.dataset.form);
-    f.setAttribute('data-layout-iframe-id', 'inline-' + id);
-    f.setAttribute('data-form-id', id);
-    f.setAttribute('loading', 'lazy');
-    box.appendChild(f);
-  });
-  if (anyForm) { var s = document.createElement('script'); s.src = 'https://link.msgsndr.com/js/form_embed.js'; document.body.appendChild(s); }
+/* ---------- reveals and counters ---------- */
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const n=+el.dataset.count,sm=el.querySelector('small');const t0=performance.now();
+  const set=v=>{el.firstChild.nodeValue=v};const f=t=>{const p=Math.min(1,(t-t0)/1500);set(Math.round(n*out(p)));if(p<1)requestAnimationFrame(f)};RM?set(n):requestAnimationFrame(f)}
+const fillCells=c=>{if(c.dataset.done)return;c.dataset.done=1;c.classList.add('in')};
+$$('.cells').forEach(c=>{const n=+c.dataset.n;c.innerHTML=Array.from({length:20},(_,i)=>`<i class="${i<n?'f':''}" style="transition-delay:${RM?0:i*45}ms"></i>`).join('')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
+  if(t.dataset.count)count(t);t.querySelectorAll&&t.querySelectorAll('[data-count]').forEach(count);if(t.classList.contains('cells'))fillCells(t);io.unobserve(t)}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
+$$('.rv,.cells,#film,.tier,#yes,.stat b').forEach(el=>io.observe(el));
 
-  /* day pass button switches the client form's interest */
-  document.querySelectorAll('[data-set-interest]').forEach(function(a){
-    a.addEventListener('click', function(){
-      var box = document.querySelector('[data-form="client"]'), fr = box && box.querySelector('iframe');
-      if (box) box.dataset.interest = a.dataset.setInterest;
-      if (fr) fr.src = formSrc(C.forms.client, a.dataset.setInterest);
-    });
-  });
+/* ---------- scroll engine: one rAF, scenes update only near the viewport ---------- */
+const scenes=[];const scene=(el,fn,pinned)=>scenes.push({el,fn,pinned});
+let ticking=false,lastY=0;
+function frame(){ticking=false;const y=scrollY,vh=innerHeight;
+  const h=H.scrollHeight-vh;$('#prog').style.transform=`scaleX(${h>0?y/h:0})`;
+  const nav=$('#nav');nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',FULL&&y>lastY+4&&y>innerHeight*1.2&&!navLock);if(y<lastY-4)nav.classList.remove('hide');lastY=y;
+  for(const s of scenes){const r=s.el.getBoundingClientRect();if(r.bottom<-vh*.25||r.top>vh*1.25)continue;
+    const p=s.pinned?clamp(-r.top/Math.max(1,r.height-vh)):clamp((vh-r.top)/(vh+r.height));s.fn(p,r)}
+  navSpy()}
+const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
+addEventListener('scroll',req,{passive:true});
+let navLock=false;
+const links=$$('.nav ul a'),secs=links.map(a=>$(a.getAttribute('href')));
+function navSpy(){let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))}
 
-  /* optional pixels */
-  if (C.metaPixelId) {
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', C.metaPixelId); fbq('track', 'PageView');
-  }
-  if (C.ga4Id) {
-    var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + C.ga4Id; document.head.appendChild(g);
-    window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', C.ga4Id);
-  }
-  function track(name){
-    if (window.gtag) gtag('event', name);
-    if (window.fbq) fbq('trackCustom', name);
-  }
-  document.querySelectorAll('[data-track]').forEach(function(el){ el.addEventListener('click', function(){ track(el.dataset.track); }); });
+/* HERO: the shoot closes into a framed image; type planes drift at different speeds */
+if(FULL){const hm=$('#hMedia'),hp=$('#hPin'),lns=$$('.hero h1 .ln');
+  scene($('#top'),p=>{const W=innerWidth,Hh=innerHeight,m=isM(),e=ease(seg(p,.05,.95));
+    const tgt=m?[.34*Hh,.06*W,.08*Hh,.06*W]:[.16*Hh,.06*W,.2*Hh,.52*W];
+    const [t,r,b,l]=tgt.map(v=>v*e);
+    hp.style.setProperty('--it',t+'px');hp.style.setProperty('--ir',r+'px');hp.style.setProperty('--ib',b+'px');hp.style.setProperty('--il',l+'px');
+    hm.style.setProperty('--hz',(1.1-.06*e).toFixed(4));hm.style.setProperty('--hd',(1-.55*e).toFixed(3));
+    hp.style.setProperty('--fo',seg(p,.55,.9).toFixed(3));
+    lns.forEach((l,i)=>l.style.setProperty('--y',(-p*Hh*(.2-i*.07)*(m?.35:1)).toFixed(1)+'px'));
+    hp.style.setProperty('--so',(1-seg(p,.15,.5)).toFixed(3));hp.style.setProperty('--sy',(-p*60).toFixed(1)+'px');
+  },true)}
 
-  /* film modal */
-  var modal = document.getElementById('film'), fv = modal.querySelector('video'), last;
-  function openFilm(){ last = document.activeElement; modal.classList.add('open'); document.body.style.overflow='hidden'; fv.play().catch(function(){}); modal.querySelector('.x').focus(); track('film_play'); }
-  function closeFilm(){ modal.classList.remove('open'); document.body.style.overflow=''; fv.pause(); if (last) last.focus(); }
-  document.querySelectorAll('[data-film]').forEach(function(b){ b.addEventListener('click', openFilm); });
-  if (params.get('film') === '1') setTimeout(openFilm, 400);
-  modal.addEventListener('click', function(e){ if (e.target === modal || e.target.classList.contains('x')) closeFilm(); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('open')) closeFilm(); });
+/* WHY: image mask opens as the argument builds; the chain lights in order */
+const chainLis=$$('#chain li');
+if(FULL){const wf=$('#whyFig');scene($('#why'),p=>{const e=out(seg(p,.12,.55));wf.style.setProperty('--wc',(18*(1-e)).toFixed(2)+'%');wf.style.setProperty('--wcx',(24*(1-e)).toFixed(2)+'%');wf.style.setProperty('--ws',(1.18-.18*e).toFixed(3));
+  chainLis.forEach(li=>{li.classList.toggle('on',li.getBoundingClientRect().top<innerHeight*.72)})})}
+else chainLis.forEach(li=>li.classList.add('on'));
 
-  /* hero loop: respect reduced motion */
-  var hv = document.querySelector('.hero video');
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches && hv) { hv.removeAttribute('autoplay'); hv.pause(); }
+/* WORK: pinned exhibition on wide screens, native swipe on touch-size screens */
+const work=$('#work'),track=$('#wkTrack'),figs=$$('#wkTrack .wk');
+function wkMode(){const swipe=!FULL||innerWidth<900||matchMedia('(pointer:coarse)').matches&&innerWidth<1100;work.classList.toggle('swipe',swipe);
+  if(swipe){work.style.height='';track.style.transform='';work.style.setProperty('--hh',$('.wk-head').offsetHeight+'px')}
+  else work.style.height=(track.scrollWidth-innerWidth+innerHeight)+'px';return swipe}
+let swipe=wkMode();
+scene(work,p=>{if(swipe)return;const max=track.scrollWidth-innerWidth;track.style.transform=`translate3d(${(-p*max).toFixed(1)}px,0,0)`;
+  work.style.setProperty('--wp',p.toFixed(4));let idx=0;
+  figs.forEach((f,i)=>{const r=f.getBoundingClientRect();const c=(r.left+r.width/2)/innerWidth-.5;f.style.setProperty('--px',(c*-60).toFixed(1)+'px');if(r.left<innerWidth*.6)idx=i});
+  $('#wkCount').textContent=String(idx+1).padStart(2,'0')+' / '+String(figs.length).padStart(2,'0')},true);
 
-  /* apparel countdown, hides itself after the deadline */
-  var END = new Date(C.apparelDeadline).getTime(), cd = document.querySelector('[data-countdown]');
-  function pad(n){ return (n < 10 ? '0' : '') + n; }
-  function tick(){
-    var diff = END - Date.now();
-    if (diff <= 0) { document.body.classList.add('apparel-closed'); clearInterval(t); return; }
-    var s = Math.floor(diff/1000);
-    cd.querySelector('[data-d]').textContent = pad(Math.floor(s/86400));
-    cd.querySelector('[data-h]').textContent = pad(Math.floor(s%86400/3600));
-    cd.querySelector('[data-m]').textContent = pad(Math.floor(s%3600/60));
-    cd.querySelector('[data-s]').textContent = pad(s%60);
-  }
-  var t = setInterval(tick, 1000); tick();
+/* SIGNATURE: one shoot assembles into a month of channels */
+const ev=$('#every'),st=$('#evStage'),A=$('#evA'),rui=$('#evReelUI'),lines=$('#evLines'),evT=$('#evTitle'),bg=$('.ev-bg');
+const shootV=A.querySelector('.shootv'),reelV=A.querySelector('.reelv');
+const AS={ /* x,y: offset from cluster centre in units of u; w: width in u; ar: w/h; r: rotation; d: fly-in direction; a,b: entry window */
+  p1:{x:-.36,y:-.2,w:.24,ar:.8,r:-2,d:[-1,-.6],a:.32,b:.44},
+  p2:{x:-.33,y:.24,w:.2,ar:.8,r:2,d:[-1,.8],a:.35,b:.46},
+  p3:{x:.58,y:.27,w:.17,ar:.8,r:3,d:[1,.8],a:.38,b:.48},
+  s3:{x:-.64,y:.03,w:.17,ar:.5625,r:-9,d:[-1.3,0],a:.46,b:.58,fan:1},
+  s2:{x:-.62,y:.02,w:.17,ar:.5625,r:-4,d:[-1.3,0],a:.47,b:.59,fan:1},
+  s1:{x:-.6,y:0,w:.17,ar:.5625,r:1,d:[-1.3,0],a:.48,b:.6},
+  web:{x:.43,y:-.19,w:.48,ar:1.48,r:0,d:[1.2,-.5],a:.6,b:.72},
+  gp:{x:.32,y:.22,w:.24,ar:.95,r:0,d:[1,.9],a:.64,b:.75}};
+const ASM={p1:{x:-.3,y:-.3,w:.3},p2:{x:-.32,y:.2,w:.26},p3:{x:.33,y:.31,w:.24},s3:{x:.36,y:-.05,w:.2},s2:{x:.34,y:-.06,w:.2},s1:{x:.32,y:-.07,w:.2},web:{x:0,y:-.56,w:.74},gp:{x:.02,y:.53,w:.34}};
+const assetEls=$$('.ev-a').map(el=>({el,k:el.dataset.k,...AS[el.dataset.k],D:AS[el.dataset.k],M:ASM[el.dataset.k]}));
+let G={};
+function evLayout(){const W=st.clientWidth,Hh=st.clientHeight,m=W<=760||W<Hh*.95;
+  const u=m?Math.min(Hh*.5,W*.96):Math.min(Hh*1.0,W*.48);
+  G={W,Hh,m,u,cx:m?W/2:W*.64,cy:m?Hh*.47:Hh*.54,kx:1};
+  G.rh=.62*u;G.rw=G.rh*9/16;
+  assetEls.forEach(a=>{Object.assign(a,m?{...a.D,...a.M}:a.D);a.pw=a.w*u;a.ph=a.pw/a.ar;a.el.style.width=a.pw+'px';a.el.style.height=a.ph+'px'});
+  rui.style.width=G.rw+'px';rui.style.height=G.rh+'px';
+  A.style.setProperty('--cx',G.cx+'px');A.style.setProperty('--cy',G.cy+'px');
+  lines.setAttribute('viewBox',`0 0 ${W} ${Hh}`);
+  lines.innerHTML=assetEls.filter(a=>!a.fan).map(a=>`<line pathLength="1" data-k="${a.k}"></line><circle r="2.5" data-k="${a.k}"></circle>`).join('')}
+const steps=$$('.ev-step'),railI=$$('#evRail i');
+let lastPh=-1,shootOn=null;
+function evUpdate(p){if(!G.W)evLayout();const {W,Hh,u,cx,cy,rw,rh,kx}=G;
+  /* 1. the shoot frame closes to a 9:16 Reel */
+  const e1=ease(seg(p,.16,.34));const sc=1-.06*ease(seg(p,.88,1));
+  const t=(cy-rh/2)*e1,r=(W-(cx+rw/2))*e1,b=(Hh-(cy+rh/2))*e1,l=(cx-rw/2)*e1;
+  A.style.setProperty('--at',t+'px');A.style.setProperty('--ar',r+'px');A.style.setProperty('--ab',b+'px');A.style.setProperty('--al',l+'px');
+  A.style.setProperty('--cs',sc);A.style.setProperty('--ao',(1-seg(p,.18,.32)).toFixed(3));
+  const ro=seg(p,.26,.34);A.style.setProperty('--ro',ro.toFixed(3));
+  rui.style.setProperty('--ro',ro.toFixed(3));rui.style.setProperty('--rp',(.15+.8*seg(p,.3,1)).toFixed(3));
+  rui.style.transform=`translate3d(${cx-rw*sc/2}px,${cy-rh*sc/2}px,0) scale(${sc})`;rui.style.transformOrigin='0 0';
+  /* only the visible footage plays */
+  const wantShoot=p<.34;if(wantShoot!==shootOn&&!RM){shootOn=wantShoot;if(wantShoot){shootV.dataset.hold='0';play(shootV);reelV.dataset.hold='1';if(p<.2)reelV.pause();}else{shootV.dataset.hold='1';shootV.pause();reelV.dataset.hold='0';play(reelV)}}
+  if(p>.2&&reelV.paused&&!RM)play(reelV);
+  /* 2. title recedes into the architectural background line */
+  const tf=seg(p,.12,.24);evT.style.setProperty('--to',(1-tf).toFixed(3));evT.style.setProperty('--ty',(-tf*60).toFixed(1)+'px');
+  bg.style.setProperty('--bo',seg(p,.18,.3).toFixed(3));bg.style.setProperty('--bx',(-(p*.45)*bg.offsetWidth*.6+W*.1).toFixed(1)+'px');
+  /* 3. assets assemble around the Reel */
+  const ld=1-ease(seg(p,.84,.96));lines.style.setProperty('--ld',ld.toFixed(3));
+  assetEls.forEach(a=>{const k=out(seg(p,a.a,a.b));const fx=cx+(a.x*u*kx)*sc,fy=cy+(a.y*u)*sc;
+    const ox=a.d[0]*W*.55*(1-k),oy=a.d[1]*Hh*.45*(1-k);
+    const x=fx+ox-a.pw/2,y=fy+oy-a.ph/2,s=(.72+.28*k)*sc,rot=a.r*k+(1-k)*a.d[0]*10;
+    a.el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${rot.toFixed(2)}deg) scale(${s.toFixed(4)})`;
+    a.el.style.opacity=k.toFixed(3);a.el.style.setProperty('--lo',k>.98&&!G.m?1:0);
+    const ln=lines.querySelector(`line[data-k="${a.k}"]`);if(ln){ln.setAttribute('x1',cx);ln.setAttribute('y1',cy);ln.setAttribute('x2',fx);ln.setAttribute('y2',fy);const c=lines.querySelector(`circle[data-k="${a.k}"]`);c.setAttribute('cx',fx);c.setAttribute('cy',fy)}});
+  /* 4. captions follow the five deliverables, then the summary */
+  const ph=p<.3?0:p<.46?1:p<.6?2:p<.74?3:p<.86?4:5;
+  if(ph!==lastPh){lastPh=ph;steps.forEach((s,i)=>s.classList.toggle('on',i===ph));for(let i=1;i<=5;i++)st.classList.toggle('ph'+i,ph>=i)}
+  railI.forEach((r,i)=>{const bounds=[[0,.3],[.3,.46],[.46,.6],[.6,.74],[.74,.86]][i];r.style.setProperty('--f',seg(p,bounds[0],bounds[1]).toFixed(3))})}
+addEventListener('resize',()=>{G={};swipe=wkMode();layoutWire();req()});
+if(FULL)scene(ev,evUpdate,true);
+else{evLayout();evUpdate(1);shootV.dataset.hold='1';}
 
-  /* reveal on scroll */
-  var els = document.querySelectorAll('.rv');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){ io.observe(e); });
-  } else els.forEach(function(e){ e.classList.add('in'); });
+/* STUDIO: one frame, two rooms; the seam travels */
+if(FULL){const sp=$('#split'),ps=$$('#split .pane>img');scene(sp,p=>{if(innerWidth<=860){sp.style.setProperty('--s','50%');return}
+  const s=50+16*ease(seg(p,.18,.42))-32*ease(seg(p,.5,.74));sp.style.setProperty('--s',s.toFixed(2)+'%');
+  ps.forEach((im,i)=>im.style.setProperty('--pp',((p-.5)*(i?-40:40)).toFixed(1)+'px'))})}
 
-  /* mobile bar after the hero */
-  var bar = document.getElementById('mbar'), hero = document.querySelector('.hero');
-  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ bar.classList.toggle('show', !es[0].isIntersecting); }).observe(hero);
-})();
+/* WEBSITES: devices settle flat as they arrive, the page scrolls inside the frame */
+$$('[data-case]').forEach(c=>{const dev=c.querySelector('.dev'),pg=c.querySelector('.pg');
+  scene(c,p=>{const e=out(seg(p,.05,.42));if(FULL){dev.style.setProperty('--rx',(16*(1-e)).toFixed(2)+'deg');dev.style.setProperty('--ry',(-10*(1-e)).toFixed(2)+'deg');dev.style.setProperty('--dy',(40*(1-e)).toFixed(1)+'px')}
+    pg.style.setProperty('--sc',(-50*ease(seg(p,.35,.8))).toFixed(2)+'%')})});
+
+/* WHY DGM: layered images on two planes */
+if(FULL){const m1=$('#dgmM1 img'),m2=$('#dgmM2');scene($('#dgm'),p=>{m1.style.setProperty('--my',((p-.5)*-90).toFixed(1)+'px');m2.style.setProperty('--my2',((p-.5)*-200).toFixed(1)+'px')})}
+
+/* CLOSE: the frame from the opening opens back to full bleed */
+if(FULL){const cm=$('#cMedia');scene($('#start'),p=>{const e=out(seg(p,.05,.5));cm.style.setProperty('--ct',(12*(1-e)).toFixed(2)+'%');cm.style.setProperty('--cr',(26*(1-e)).toFixed(2)+'%')})}
+
+$$('.nav a[href^="#"], a.btn[href^="#"], a[data-path]').forEach(a=>a.addEventListener('click',()=>{navLock=true;$('#nav').classList.remove('hide');setTimeout(()=>navLock=false,1200)}));
+requestAnimationFrame(frame);
+
+/* clock */
+const clk2=()=>{const d=new Date();$('#clock').textContent=(d.getHours()%12||12)+':'+String(d.getMinutes()).padStart(2,'0')};clk2();setInterval(clk2,20000);
+
+/* ===== demo (logic unchanged; each event now travels visibly from the phone to the inbox) ===== */
+const dStage=$('#dStage'),wireP=$('#wireP'),wireH=$('#wireH');let wd='';
+function layoutWire(){const s=dStage.getBoundingClientRect(),ph=$('#phone').getBoundingClientRect(),ib=$('#inbox').getBoundingClientRect();
+  const stacked=ib.top>ph.bottom-10;let d;
+  if(stacked){const x1=ph.left+ph.width/2-s.left,y1=ph.bottom-s.top,x2=ib.left+ib.width/2-s.left,y2=ib.top-s.top;d=`M${x1},${y1} C${x1},${y1+40} ${x2},${y2-40} ${x2},${y2}`}
+  else{const x1=ph.right-s.left,y1=ph.top+ph.height*.42-s.top,x2=ib.left-s.left,y2=ib.top+110-s.top;d=`M${x1},${y1} C${x1+60},${y1} ${x2-60},${y2} ${x2},${y2}`}
+  wd=d;wireP.setAttribute('d',d);wireH.setAttribute('d',d)}
+layoutWire();new ResizeObserver(layoutWire).observe(dStage);
+function packet(){if(RM){$('#inbox').classList.add('ping');setTimeout(()=>$('#inbox').classList.remove('ping'),900);return}
+  layoutWire();const len=wireP.getTotalLength();if(!len)return;const dot=document.createElement('i');dot.className='pkt';dStage.appendChild(dot);
+  const kf=[];for(let i=0;i<=24;i++){const pt=wireP.getPointAtLength(len*i/24);kf.push({transform:`translate(${pt.x}px,${pt.y}px)`})}
+  dot.animate(kf,{duration:650,easing:'cubic-bezier(.4,0,.2,1)'}).onfinish=()=>{dot.remove();$('#inbox').classList.add('ping');setTimeout(()=>$('#inbox').classList.remove('ping'),700)};
+  wireH.animate([{opacity:.9},{opacity:0}],{duration:900})}
+
+const views=[$('#v0'),$('#v1'),$('#v2'),$('#v3')];let cur=0,submitted=false,stage=0,busy=false,t0=0;
+const railBtns=$$('#rail button');
+function show(i){views.forEach((v,k)=>{v.classList.toggle('off-r',k>i);v.classList.toggle('off-l',k<i)});cur=i;$('#sb').classList.toggle('dk',i>0);
+  railBtns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('done',k<i)});views[i].scrollTop=0}
+railBtns.forEach(b=>b.onclick=()=>{const s=+b.dataset.step;if(s===4){$('#pipeline').scrollIntoView({behavior:RM?'auto':'smooth'});return}if(s===3&&!submitted)return;show(s)});
+$('#adTap').onclick=$('#adCta').onclick=()=>show(1);$('#adTap').onkeydown=e=>{if(e.key==='Enter')show(1)};
+$('#hrt').onclick=e=>{e.currentTarget.classList.toggle('liked');e.currentTarget.textContent=e.currentTarget.classList.contains('liked')?'♥':'♡'};
+$('#toForm').onclick=()=>show(2);
+$$('.chips').forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))}));
+const chip=f=>$(`.chips[data-f="${f}"] .on`)?.textContent||'';
+function fillSample(){$('#fName').value='Alex Morgan';$('#fPhone').value='(858) 555-0142';$('#fArea').value='Del Mar';
+  [['goal','Get stronger'],['time','Early AM']].forEach(([f,v])=>$$(`.chips[data-f="${f}"] button`).forEach(b=>b.classList.toggle('on',b.textContent===v)))}
+$('#loadSample').onclick=()=>{fillSample();if(!submitted)show(2);$('#dStage').scrollIntoView({behavior:RM?'auto':'smooth',block:innerHeight>820?'center':'start'})};
+const now=()=>{const d=new Date();return [d.getHours(),d.getMinutes(),d.getSeconds()].map(n=>String(n).padStart(2,'0')).join(':')};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function log(icon,txt,sub,sms){packet();const li=document.createElement('li');li.innerHTML=`<time>${now()}</time><i>${icon}</i><div>${esc(txt)}${sub?`<small>${esc(sub)}</small>`:''}${sms?`<span class="sms">${esc(sms)}</span>`:''}</div>`;$('#log').prepend(li)}
+const STAGES=['New lead','Contacted','Consult booked','Showed','Client'];
+function setStage(n){stage=n;$('#stgName').textContent=STAGES[n];$$('#bars i').forEach((b,k)=>b.classList.toggle('on',k<=n));renderBoard(true);$('#advance').disabled=$('#advance2').disabled=n>=4||!submitted;
+  const lc=$('#leadCard');lc.classList.remove('flash');void lc.offsetWidth;lc.classList.add('flash')}
+$('#fm').addEventListener('submit',async e=>{e.preventDefault();if(busy||submitted)return;
+  if(!$('#fName').value.trim()){fillSample()}
+  if(!chip('goal'))$$('.chips[data-f="goal"] button')[0].classList.add('on');if(!chip('time'))$$('.chips[data-f="time"] button')[0].classList.add('on');
+  busy=true;$('#sending').classList.add('on');t0=performance.now();await wait(900);$('#sending').classList.remove('on');
+  const name=$('#fName').value.trim(),first=name.split(' ')[0],goal=chip('goal'),time=chip('time'),area=$('#fArea').value,phone=$('#fPhone').value.trim();
+  submitted=true;railBtns[3].disabled=false;
+  $('#dnTitle').textContent=`You're in, ${first}.`;
+  $('#dnSum').innerHTML=`<b>Goal</b> · ${esc(goal)}<br><b>Best time</b> · ${esc(time)}<br><b>Area</b> · ${esc(area)}<br><b>We'll text</b> · ${esc(phone||'your mobile')}`;
+  show(3);
+  $('#wait').style.display='none';$('#leadCard').classList.add('on');$('#stg').classList.add('on');
+  $('#lcAv').textContent=name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();$('#lcName').textContent=name;
+  $('#lcMeta').textContent=`Legacy ${area} · ${goal} · ${time} · via Instagram Reel ad`;
+  setStage(0);log('+','Contact created: '+name,'Source: Instagram · "Train at the standard" Reel');
+  await wait(700);log('#','Tagged: '+goal.toLowerCase()+' · '+time.toLowerCase(),'Lead score 82 · prefers '+area);
+  await wait(800);const msg=`Hey ${first}, it's Coach Marcus at Legacy. Got your request! Does Tue 7:00am work for your consult? Reply YES to lock it in.`;
+  log('✉','Text sent to '+first,'Automation · instant reply',msg);
+  const secs=((performance.now()-t0)/1000).toFixed(1);$('#speed').textContent=secs+' sec';
+  $('#notifTxt').textContent=msg;$('#notif').classList.add('on');setStage(1);
+  await wait(900);log('!','Coach Marcus notified','Push + email · call within 1 hour');
+  await wait(700);log('✓','Task created: call '+first+' today','Assigned to Coach Marcus');
+  busy=false;await wait(2800);$('#notif').classList.remove('on');
+});
+$('#notif').onclick=()=>$('#notif').classList.remove('on');
+async function advance(){if(!submitted||busy||stage>=4)return;busy=true;const first=$('#lcName').textContent.split(' ')[0];
+  const n=stage+1;setStage(n);
+  if(n===2){log('📅','Consult booked · Tue 7:00am','Calendar invite sent · reminders set for 24h and 2h before')}
+  if(n===3){log('✓','Showed · first session complete','Review request scheduled for 2 hours after');await wait(600);log('✉','Text sent to '+first,'Automation · review ask',`Great work today, ${first}! If you have 30 seconds, a Google review helps a lot.`)}
+  if(n===4){log('$','Client signed · $480/mo','Example value · 2x/week training');}
+  busy=false}
+$('#advance').onclick=$('#advance2').onclick=()=>{if(!submitted){$('#demo').scrollIntoView({behavior:RM?'auto':'smooth'});return}advance()};
+$('#reset').onclick=()=>{location.hash='';submitted=false;busy=false;stage=0;$('#log').innerHTML='';$('#wait').style.display='';$('#leadCard').classList.remove('on');$('#stg').classList.remove('on');$('#speed').textContent='—';
+  $('#fm').reset();$$('.chips button').forEach(b=>b.classList.remove('on'));railBtns[3].disabled=true;$('#notif').classList.remove('on');$('#advance').disabled=true;show(0);renderBoard()};
+$('#autoplay').onclick=async()=>{if(busy)return;$('#reset').click();$('#dStage').scrollIntoView({behavior:RM?'auto':'smooth',block:innerHeight>820?'center':'start'});await wait(1100);
+  $('#adTap').animate([{transform:'scale(1)'},{transform:'scale(.97)'},{transform:'scale(1)'}],{duration:300});await wait(350);show(1);await wait(1900);
+  $('#v1').scrollTo({top:240,behavior:'smooth'});await wait(1100);show(2);await wait(900);fillSample();await wait(1100);$('#fm').requestSubmit()};
+
+/* ===== pipeline board: same data and values; cards FLIP between stages, totals tween ===== */
+const sample=[[0,'Priya','Del Mar','Move better',320],[0,'Jordan','San Diego','Lose weight',480],[1,'Sam','Del Mar','Come back from injury',600],[2,'Taylor','San Diego','Get stronger',480],[2,'Morgan','Del Mar','Lose weight',320],[3,'Jamie','San Diego','Get stronger',480],[4,'Dana','Del Mar','Move better',480],[4,'Lee','San Diego','Get stronger',600]];
+const SC=['#5E5850','#7E6A44','#C8A24A','#DCC07A','#6FBF8E'];
+let prevVal=0,prevMem=0,prevStage=-1;
+function tween(el,from,to,fmt){if(from===to||RM){el.textContent=fmt(to);return}const t0=performance.now();el.classList.add('up');
+  const f=t=>{const p=Math.min(1,(t-t0)/700);el.textContent=fmt(Math.round(from+(to-from)*out(p)));if(p<1)requestAnimationFrame(f);else setTimeout(()=>el.classList.remove('up'),400)};requestAnimationFrame(f)}
+function renderBoard(moved){const before={};$$('#board .card').forEach(c=>before[c.dataset.k]=c.getBoundingClientRect());
+  const cols=STAGES.map(()=>[]);sample.forEach(c=>cols[c[0]].push({n:c[1],a:c[2],g:c[3],v:c[4]}));
+  if(submitted)cols[stage].unshift({n:$('#lcName').textContent,a:$('#fArea').value,g:chip('goal'),v:480,me:1});
+  const all=cols.flat(),total=all.reduce((s,c)=>s+c.v,0)||1;
+  $('#board').innerHTML=cols.map((cs,i)=>{const v=cs.reduce((s,c)=>s+c.v,0);return `<div class="col${moved&&submitted&&i===stage?' hit':''}" style="--st:${SC[i]}"><h4>${STAGES[i]}<span class="n">${cs.length}</span><span class="v"><span>$${v.toLocaleString()}/mo</span><span>${Math.round(v/total*100)}%</span></span><span class="meter"><i style="width:${v/total*100}%"></i></span></h4><div class="cards">${cs.map(c=>`<div class="card${c.me?' me':''}" data-k="${c.me?'__me':esc(c.n)}"><b>${esc(c.n)}<em>${c.me?'your demo lead':'sample'}</em></b><small><span>${esc(c.a)} · ${esc(c.g)}</span><span>$${c.v}/mo</span></small></div>`).join('')}</div></div>`}).join('');
+  $$('#board .card').forEach(c=>{const b=before[c.dataset.k];if(!b||RM)return;const a=c.getBoundingClientRect();const dx=b.left-a.left,dy=b.top-a.top;
+    if(Math.abs(dx)+Math.abs(dy)>1)c.animate([{transform:`translate(${dx}px,${dy}px)`,boxShadow:'0 20px 40px -10px rgba(0,0,0,.8)'},{transform:'none',boxShadow:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.2,1)'})});
+  const me=$('#board .card.me');if(me&&moved&&stage!==prevStage&&!RM){const t=document.createElement('span');t.className='toast';t.textContent=STAGES[stage];me.appendChild(t)}prevStage=submitted?stage:-1;
+  const val=all.reduce((s,c)=>s+c.v,0),mem=cols[4].length;
+  tween($('#kVal'),prevVal,val,v=>'$'+v.toLocaleString());tween($('#kMem'),prevMem,mem,v=>String(v));prevVal=val;prevMem=mem}
+renderBoard();
+
+/* ===== launch: tracked GHL forms behind the path tabs ===== */
+const C=window.LPI;
+const KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
+const qp=new URLSearchParams(location.search);let utm={};
+try{utm=JSON.parse(sessionStorage.getItem('lpi_utm')||'{}')}catch(e){}
+KEYS.forEach(k=>{if(qp.get(k)&&!utm[k])utm[k]=qp.get(k)});
+try{sessionStorage.setItem('lpi_utm',JSON.stringify(utm))}catch(e){}
+const PATHS={trainer:{form:'trainer',interest:'trainer-tour'},client:{form:'client',interest:'personal-training'},daypass:{form:'client',interest:'day-pass'},vip:{form:'vip',interest:'vip-access'}};
+const formSrc=(id,interest)=>{const q=new URLSearchParams(utm);q.set('lead_source',C.leadSource);q.set('interest',interest);q.set('landing_page',location.origin+location.pathname);return 'https://api.leadconnectorhq.com/widget/form/'+id+'?'+q.toString()};
+const fw=$('#formwrap');let embedLoaded=false,curPath='';
+function ev_(name){if(window.gtag)gtag('event',name);if(window.fbq)fbq('trackCustom',name)}
+function setPath(k){if(!PATHS[k]||k===curPath)return;curPath=k;
+  $$('.tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===k)));
+  $$('[data-copy]').forEach(d=>d.hidden=d.dataset.copy!==k);
+  const p=PATHS[k],id=C.forms[p.form];
+  if(!id){fw.innerHTML=`<div class="pending"><div><b>Form connecting</b>The ${p.form==='client'?'Get Matched':p.form==='vip'?'VIP Access':'Trainer Tour'} form appears here once its GHL form ID is added.</div></div>`;return}
+  fw.innerHTML='';const f=document.createElement('iframe');
+  f.src=formSrc(id,p.interest);f.id='inline-'+id;f.title='Legacy '+k+' form';
+  [['data-layout',"{'id':'INLINE'}"],['data-trigger-type','alwaysShow'],['data-activation-type','alwaysActivated'],['data-deactivation-type','neverDeactivate'],['data-form-name','Legacy Launch '+k],['data-layout-iframe-id','inline-'+id],['data-form-id',id]].forEach(([a,v])=>f.setAttribute(a,v));
+  fw.appendChild(f);
+  if(!embedLoaded){embedLoaded=true;const sc=document.createElement('script');sc.src='https://link.msgsndr.com/js/form_embed.js';document.body.appendChild(sc)}}
+$$('.tabs [role=tab]').forEach(b=>b.addEventListener('click',()=>{setPath(b.dataset.tab);ev_('tab_'+b.dataset.tab)}));
+$$('[data-path]').forEach(a=>a.addEventListener('click',()=>setPath(a.dataset.path)));
+setPath(PATHS[qp.get('path')]?qp.get('path'):'trainer');
+$$('[data-track]').forEach(el=>el.addEventListener('click',()=>ev_(el.dataset.track)));
+
+/* optional pixels */
+if(C.metaPixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',C.metaPixelId);fbq('track','PageView')}
+if(C.ga4Id){const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+C.ga4Id;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',C.ga4Id)}
+
+/* film modal */
+const modal=$('#film'),fv=modal.querySelector('video');let lastF;
+const openFilm=()=>{lastF=document.activeElement;modal.classList.add('open');document.body.style.overflow='hidden';fv.play().catch(()=>{});modal.querySelector('.x').focus();ev_('film_play')};
+const closeFilm=()=>{modal.classList.remove('open');document.body.style.overflow='';fv.pause();if(lastF)lastF.focus()};
+$$('[data-film]').forEach(b=>b.addEventListener('click',openFilm));
+modal.addEventListener('click',e=>{if(e.target===modal||e.target.classList.contains('x'))closeFilm()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeFilm()});
+if(qp.get('film')==='1')setTimeout(openFilm,500);
+
+/* Founding Collection countdown, removes itself after the deadline */
+const END=new Date(C.apparelDeadline).getTime(),cdEl=$('[data-countdown]');
+const pad2=n=>(n<10?'0':'')+n;
+function cdTick(){const d=END-Date.now();if(d<=0){H.classList.add('apparel-closed');clearInterval(cdT);return}
+  const s=Math.floor(d/1000);cdEl.querySelector('[data-d]').textContent=pad2(Math.floor(s/86400));cdEl.querySelector('[data-h]').textContent=pad2(Math.floor(s%86400/3600));cdEl.querySelector('[data-m]').textContent=pad2(Math.floor(s%3600/60));cdEl.querySelector('[data-s]').textContent=pad2(s%60)}
+const cdT=setInterval(cdTick,1000);cdTick();
+}
 </script>
 </body>
 </html>
