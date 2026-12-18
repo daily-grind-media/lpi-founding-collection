@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day Pass Requested | Legacy Performance Institute</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/assets/img/lp-monogram.svg">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>
+/* Optional conversion pixels: add the same IDs used on the launch page */
+window.LPI_TY = { metaPixelId: '', ga4Id: '', event: 'day_pass' };
+</script>
+</head>
+<body class="ty">
+<header><a href="/launch"><img src="/assets/img/lp-lockup.svg" alt="Legacy Performance Institute"></a></header>
+<main>
+  <div class="wrap">
+    <div class="label">Day pass requested</div>
+    <h1>Your day pass <em>is on the way.</em></h1>
+    <p class="lede">A Legacy Representative will text you shortly to get your $50 day pass set up at Del Mar or San Diego.</p>
+    <ol>
+      <li><span>01</span>We confirm your day and preferred location.</li>
+      <li><span>02</span>You get everything you need before you arrive.</li>
+      <li><span>03</span>Walk in and train like a member for the day.</li>
+    </ol>
+    <div class="ctas">
+      <a class="btn" href="/launch?film=1">Watch the film</a>
+      <a class="btn ghost" href="https://www.instagram.com/legacyperformance_delmar/" target="_blank" rel="noopener">Follow Del Mar</a>
+      <a class="btn ghost" href="https://www.instagram.com/legacyperformance_sd/" target="_blank" rel="noopener">Follow San Diego</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <span>© 2026 Legacy Performance Institute. Operated by CGSS.</span>
+  <span><a href="https://legacyperformanceinstitute.com/privacy">Privacy</a> · <a href="https://legacyperformanceinstitute.com/terms">Terms</a> · <a href="https://legacyperformanceinstitute.com/sms-terms">SMS Terms</a></span>
+</footer>
+<script>
+(function(){
+  var C = window.LPI_TY;
+  if (C.metaPixelId) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', C.metaPixelId); fbq('track', 'Lead', {content_name: C.event});
+  }
+  if (C.ga4Id) {
+    var g=document.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id='+C.ga4Id; document.head.appendChild(g);
+    window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)}; gtag('js',new Date()); gtag('config',C.ga4Id); gtag('event','generate_lead',{lead_type:C.event});
+  }
+})();
+</script>
+</body>
+</html>

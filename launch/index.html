@@ -23,7 +23,7 @@
 </style>
 <script>
 window.LPI={
-  forms:{trainer:'pHbqbQla2EltC4RaNRRm',client:'dGFpOczxfX9uwHyRDast',vip:'gYaiupArHBNHd9y4bcuw'},   /* GHL form IDs: Legacy Launch | Trainer Tour · Get Matched (also day pass) · VIP Access */
+  forms:{trainer:'pHbqbQla2EltC4RaNRRm',client:'dGFpOczxfX9uwHyRDast',daypass:'CQOpBPgjHzx7n5CtLFPZ',vip:'gYaiupArHBNHd9y4bcuw'},   /* GHL form IDs: Legacy Launch | Trainer Tour · Get Matched (also day pass) · VIP Access */
   leadSource:'legacy-launch-page',
   metaPixelId:'', ga4Id:'',
   apparelDeadline:'2026-12-18T17:00:00-08:00'
@@ -627,7 +627,7 @@ const qp=new URLSearchParams(location.search);let utm={};
 try{utm=JSON.parse(sessionStorage.getItem('lpi_utm')||'{}')}catch(e){}
 KEYS.forEach(k=>{if(qp.get(k)&&!utm[k])utm[k]=qp.get(k)});
 try{sessionStorage.setItem('lpi_utm',JSON.stringify(utm))}catch(e){}
-const PATHS={trainer:{form:'trainer',interest:'trainer-tour'},client:{form:'client',interest:'personal-training'},daypass:{form:'client',interest:'day-pass'},vip:{form:'vip',interest:'vip-access'}};
+const PATHS={trainer:{form:'trainer',interest:'trainer-tour'},client:{form:'client',interest:'personal-training'},daypass:{form:'daypass',interest:'day-pass'},vip:{form:'vip',interest:'vip-access'}};
 const formSrc=(id,interest)=>{const q=new URLSearchParams(utm);q.set('lead_source',C.leadSource);q.set('interest',interest);q.set('landing_page',location.origin+location.pathname);return 'https://api.leadconnectorhq.com/widget/form/'+id+'?'+q.toString()};
 const fw=$('#formwrap');let embedLoaded=false,curPath='';
 function ev_(name){if(window.gtag)gtag('event',name);if(window.fbq)fbq('trackCustom',name)}
@@ -635,7 +635,7 @@ function setPath(k){if(!PATHS[k]||k===curPath)return;curPath=k;
   $$('.tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===k)));
   $$('[data-copy]').forEach(d=>d.hidden=d.dataset.copy!==k);
   const p=PATHS[k],id=C.forms[p.form];
-  if(!id){fw.innerHTML=`<div class="pending"><div><b>Form connecting</b>The ${p.form==='client'?'Get Matched':p.form==='vip'?'VIP Access':'Trainer Tour'} form appears here once its form ID is added.</div></div>`;return}
+  if(!id){fw.innerHTML=`<div class="pending"><div><b>Form connecting</b>The ${p.form==='client'?'Get Matched':p.form==='daypass'?'Day Pass':p.form==='vip'?'VIP Access':'Trainer Tour'} form appears here once its form ID is added.</div></div>`;return}
   fw.innerHTML='';const f=document.createElement('iframe');
   f.src=formSrc(id,p.interest);f.id='inline-'+id;f.title='Legacy '+k+' form';
   [['data-layout',"{'id':'INLINE'}"],['data-trigger-type','alwaysShow'],['data-activation-type','alwaysActivated'],['data-deactivation-type','neverDeactivate'],['data-form-name','Legacy Launch '+k],['data-layout-iframe-id','inline-'+id],['data-form-id',id]].forEach(([a,v])=>f.setAttribute(a,v));
