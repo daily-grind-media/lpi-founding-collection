@@ -199,6 +199,11 @@ h1,h2,h3{margin:0;font-family:var(--m);font-weight:400;color:var(--iv);text-tran
 .svc{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(30px,4vw,50px)}
 .svc span{font:400 12.5px/1 var(--s);letter-spacing:.3em;background:rgba(13,13,14,.6);text-transform:uppercase;padding:14px 18px;border:1px solid var(--line);color:var(--iv);transition:border-color .25s,color .25s}
 .svc span:hover{border-color:var(--gold);color:var(--gold)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:clamp(40px,5vw,70px)}
+.duo figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#111}
+.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}
+.duo figure:hover img{transform:scale(1.04)}
+@media(max-width:700px){.duo{grid-template-columns:1fr}}
 @media(max-width:900px){.method{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.method{grid-template-columns:1fr}}
 
@@ -470,6 +475,10 @@ footer .ig{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:12
     </div>
     <div class="svc rv">
       <span>Personal Training</span><span>Performance Assessment</span><span>Strength + Conditioning</span><span>Recovery</span><span>Nutrition + Lifestyle</span><span>Longevity</span>
+    </div>
+    <div class="duo">
+      <figure class="rv"><img src="/assets/media/bp-sled-1920.webp" srcset="/assets/media/bp-sled-900.webp 900w, /assets/media/bp-sled-1920.webp 1920w" sizes="(max-width:700px) 100vw, 50vw" alt="An athlete driving a sled push on the Legacy floor" loading="lazy" style="object-position:60% 50%"></figure>
+      <figure class="rv d1"><img src="/assets/media/bp-row-1920.webp" srcset="/assets/media/bp-row-900.webp 900w, /assets/media/bp-row-1920.webp 1920w" sizes="(max-width:700px) 100vw, 50vw" alt="An athlete grinding through a cable row" loading="lazy" style="object-position:60% 40%"></figure>
     </div>
   </div>
 </section>
