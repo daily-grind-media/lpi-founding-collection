@@ -241,18 +241,19 @@ h1,h2,h3{margin:0;font-family:var(--m);font-weight:400;color:var(--iv);text-tran
 
 /* LOCATIONS */
 .loc{display:grid;grid-template-columns:1fr 1fr}
-.loc a{position:relative;min-height:clamp(340px,44vw,560px);overflow:hidden;display:flex;align-items:flex-end;padding:clamp(26px,4vw,56px)}
-.loc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}
+.loc a{position:relative;min-height:clamp(420px,44vw,600px);overflow:hidden;display:flex;align-items:flex-end;padding:clamp(26px,4vw,56px);background:var(--ob)}
+.loc img{position:absolute;top:0;right:0;height:100%;width:auto;max-width:72%;object-fit:cover;object-position:50% 0;transform-origin:70% 30%;transition:transform 1.2s var(--e)}
 .loc a:hover img{transform:scale(1.05)}
-.loc a:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(13,13,14,.95) 10%,rgba(13,13,14,.2) 70%)}
-.loc .t{position:relative;z-index:2}
+.loc a:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--ob) 28%,rgba(13,13,14,.55) 48%,rgba(13,13,14,0) 70%),linear-gradient(0deg,rgba(13,13,14,.9) 0%,rgba(13,13,14,0) 45%)}
+.loc .t{position:relative;z-index:2;max-width:58%}
 .loc h3{font-size:clamp(30px,4vw,64px)}
 .loc p{margin:14px 0 0;font-size:15px;color:var(--sand)}
 .loc .lt{display:inline-block;margin-top:18px;font:400 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .loc a+a{border-left:1px solid var(--line)}
 .loc .mono{position:absolute;inset:0;z-index:0;background:radial-gradient(70% 70% at 70% 30%,#2a2418,#0D0D0E 70%);display:grid;place-items:center}
 .loc .mono img{position:static;width:44%;height:auto;opacity:.18;object-fit:contain}
-@media(max-width:760px){.loc{grid-template-columns:1fr}.loc a+a{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:1000px){.loc .t{max-width:none}}
+@media(max-width:760px){.loc{grid-template-columns:1fr}.loc a+a{border-left:0;border-top:1px solid var(--line)}.loc a{min-height:0;padding-top:0;flex-direction:column;align-items:stretch}.loc img{position:relative;width:100%;max-width:none;height:auto;aspect-ratio:4/5;object-position:50% 0}.loc a:before{background:linear-gradient(0deg,var(--ob) 22%,rgba(13,13,14,0) 50%)}.loc .t{margin-top:-120px}}
 
 /* START */
 .start{padding:clamp(90px,12vw,160px) 0;position:relative;overflow:hidden}
@@ -510,11 +511,11 @@ footer .ig{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:12
 <!-- LOCATIONS -->
 <section class="loc" aria-label="Locations">
   <a href="https://legacyperformanceinstitute.com/del-mar" target="_blank" rel="noopener" data-track="loc_delmar">
-    <img src="/assets/media/p-more-than-strength-dm.webp" alt="Training at Legacy Del Mar" loading="lazy" style="object-position:50% 30%">
+    <img src="/assets/media/p-more-than-strength-dm.webp" alt="A Legacy member in Del Mar" loading="lazy" width="640" height="960">
     <div class="t"><span class="k">Location 01</span><h3 style="margin-top:16px">Del Mar</h3><p>12264 El Camino Real, Suite 60 · San Diego, CA 92130<br>Daily 5 AM – 10 PM · 24/7 VIP access</p><span class="lt">Explore Del Mar ↗</span></div>
   </a>
   <a href="https://legacyperformanceinstitute.com/san-diego" target="_blank" rel="noopener" data-track="loc_sd">
-    <img src="/assets/media/exterior-1280.webp" alt="Legacy Performance Institute San Diego exterior" loading="lazy">
+    <img src="/assets/media/p-pressure-sd.webp" alt="Pad work in the San Diego boxing ring" loading="lazy" width="640" height="801">
     <div class="t"><span class="k">Location 02</span><h3 style="margin-top:16px">San Diego</h3><p>4030B Sports Arena Blvd · San Diego, CA 92110<br>Mon–Fri 6 AM – 9 PM · Sat–Sun 8 AM – 6 PM · 24/7 VIP access</p><span class="lt">Explore San Diego ↗</span></div>
   </a>
 </section>
