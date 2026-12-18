@@ -152,8 +152,8 @@ h1,h2,h3{margin:0;font-family:var(--m);font-weight:400;color:var(--iv);text-tran
 .panel .bg{position:absolute;top:0;bottom:0;right:0;width:33%}
 .panel .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s var(--e)}
 .panel.on .bg img{transform:scale(1)}
-.panel .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ob) 0%,rgba(13,13,14,.35) 22%,rgba(13,13,14,0) 45%),linear-gradient(0deg,rgba(13,13,14,.55),transparent 35%)}
-.panel .bg:before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:1px;background:linear-gradient(transparent,var(--gold),transparent);z-index:2;opacity:.6}
+.panel .bg{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 7%,rgba(0,0,0,.85) 14%,#000 20%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.45) 7%,rgba(0,0,0,.85) 14%,#000 20%)}
+.panel .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,13,14,.45),transparent 30%)}
 .panel:before{content:"";position:absolute;inset:0;z-index:0;background:url(/assets/media/leaf-shadow.webp) left center/auto 120% no-repeat;opacity:.5;pointer-events:none}
 .panel .in{position:relative;z-index:2;width:100%;padding:90px calc(33% + var(--pad)) clamp(40px,7vh,80px) var(--pad);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,3.5vw,60px);align-items:end}
 .panel .num{font:400 clamp(16px,1.3vw,18px)/1 var(--m);color:var(--gold);letter-spacing:.2em}
@@ -177,9 +177,8 @@ h1,h2,h3{margin:0;font-family:var(--m);font-weight:400;color:var(--iv);text-tran
 @media(max-width:1100px){.panel .in{grid-template-columns:1fr;padding-right:calc(36% + 30px)}.panel{height:auto;min-height:100svh}}
 @media(max-width:760px){
  .panel{position:relative;height:auto;min-height:0;display:block}
- .panel .bg{position:relative;width:100%;height:118vw;max-height:620px}
+ .panel .bg{position:relative;width:100%;height:118vw;max-height:620px;-webkit-mask-image:none;mask-image:none}
  .panel .bg:after{background:linear-gradient(0deg,var(--ob) 0%,rgba(13,13,14,0) 40%)}
- .panel .bg:before{display:none}
  .panel .in{grid-template-columns:1fr;padding:0 var(--pad) 70px;margin-top:-90px}
 }
 
@@ -434,7 +433,7 @@ footer .ig{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:12
   </article>
 
   <article class="panel vip" id="vip">
-    <div class="bg"><img src="/assets/media/p-pressure-sd.webp" alt="A Legacy coach holding pads in the boxing ring" loading="lazy" width="640" height="960" style="object-position:40% 40%"></div>
+    <div class="bg"><img src="/assets/media/p-coaching-dm.webp" alt="A Legacy trainer coaching a client on the cable in Del Mar" loading="lazy" width="640" height="960" style="object-position:52% 30%"></div>
     <div class="in">
       <div>
         <div class="num">03 <b>/ 03 · VIP access</b></div>
